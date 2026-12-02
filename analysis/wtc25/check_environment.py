@@ -3,7 +3,7 @@
 import sys, json
 from pathlib import Path
 from importlib.metadata import version, PackageNotFoundError
-ROOT=Path(__file__).resolve().parents[1]
+from wtc_config import NATIVE as ROOT
 try:
     import pywt
     ver=version('PyWavelets')

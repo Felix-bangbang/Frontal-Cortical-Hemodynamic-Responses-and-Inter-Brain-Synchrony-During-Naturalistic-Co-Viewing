@@ -16,7 +16,8 @@ import numpy as np,pandas as pd
 from scipy import fft
 from scipy.signal import resample_poly
 from scipy.ndimage import convolve1d
-ROOT=Path(__file__).resolve().parents[1];CACHE=ROOT/'cache';META=ROOT/'metadata';OUT=ROOT/'wtc_channels';OUT.mkdir(exist_ok=True)
+from wtc_config import META,SPATIAL,WORK
+CACHE=WORK/'spatial25_cache';OUT=SPATIAL/'wtc_channels';OUT.mkdir(parents=True,exist_ok=True)
 P=pd.read_csv(META/'participants_sorted.csv');GOOD=np.load(META/'good_92x24.npy');A=np.flatnonzero(P.role=='A');B=np.flatnonzero(P.role=='B');assert len(A)==len(B)==46 and np.array_equal(P.dyad.to_numpy()[A],P.dyad.to_numpy()[B])
 FILMS=('Audio','Comedy','Horror');MARKERS=('hbo','hbr');VERSIONS=('raw','gsr','pc1','sub08');WINDOWS=(50,100,150,'block')
 BANDS={'raw':(.02,.10),'gsr':(.02,.10),'pc1':(.02,.10),'sub08':(.02,.08)}
@@ -63,7 +64,7 @@ class Kernel:
         return self.block(r)
 
 def arrays(f,m,v,rate):
-    p=ROOT/f'cache_{rate}hz';p.mkdir(exist_ok=True);out=p/f'{f}_{m}_{v}.npy'
+    p=WORK/f'spatial25_cache_{rate}hz';p.mkdir(parents=True,exist_ok=True);out=p/f'{f}_{m}_{v}.npy'
     if not out.exists():
         X=np.stack([np.load(CACHE/f'{x.id}.npz')[f'{f}_{m}_{v}'] for x in P.itertuples()]);X=X if rate==25 else resample_poly(X,1,5,axis=2).astype(np.float32)
         tmp=out.with_suffix('.tmp.npy');np.save(tmp,X);tmp.replace(out)
@@ -72,7 +73,7 @@ def arrays(f,m,v,rate):
 def task(f,m,v,ch,rate,backend):
     t=time.monotonic();out=OUT/f'{backend}_{rate}Hz_{f}_{m}_{v}_ch{ch:02d}.npz'
     if out.exists():return (f,m,v,ch,'cached')
-    X=np.load(ROOT/f'cache_{rate}hz/{f}_{m}_{v}.npy',mmap_mode='r')[:,ch];k=Kernel(rate,backend,X.shape[-1],BANDS[v]);good=GOOD[:,ch];wa={};aa={}
+    X=np.load(WORK/f'spatial25_cache_{rate}hz/{f}_{m}_{v}.npy',mmap_mode='r')[:,ch];k=Kernel(rate,backend,X.shape[-1],BANDS[v]);good=GOOD[:,ch];wa={};aa={}
     for j in np.flatnonzero(good):wa[j],aa[j]=k.wave(X[j])
     M=np.full((len(k.names),46,46),np.nan,np.float32);sel=np.flatnonzero(good[B]);batch=8 if rate==5 else 2
     for i,a in enumerate(A):
@@ -100,7 +101,7 @@ def validate(rate,backend):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--rate',type=int,choices=(25,),default=25);p.add_argument('--backend',choices=('official',),default='official');p.add_argument('--films',default=','.join(FILMS));p.add_argument('--markers',default=','.join(MARKERS));p.add_argument('--versions',default=','.join(VERSIONS));p.add_argument('--channels',default=','.join(map(str,range(24))));p.add_argument('--workers',type=int,default=2);p.add_argument('--validate-only',action='store_true');args=p.parse_args()
-    result=validate(args.rate,args.backend);pd.DataFrame(result).to_csv(ROOT/'results'/f'WTC_Internal_Validation_{args.backend}_{args.rate}Hz.csv',index=False)
+    result=validate(args.rate,args.backend);pd.DataFrame(result).to_csv(SPATIAL/f'WTC_Internal_Validation_{args.backend}_{args.rate}Hz.csv',index=False)
     if args.validate_only:return
     combinations=[(f,m,v) for f in args.films.split(',') for m in args.markers.split(',') for v in args.versions.split(',')]
     for f,m,v in combinations:arrays(f,m,v,args.rate)

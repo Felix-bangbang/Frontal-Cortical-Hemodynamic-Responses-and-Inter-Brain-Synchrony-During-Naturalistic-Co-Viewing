@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reviewer revision batch 05: effect uncertainty (jackknife / Welch SE and t intervals), TOST equivalence margins,
-Bayes factors, power sensitivity and signal quality. Inputs (inputs/) are written by ../refresh.py and
-analysis/write_quality.py; no SNIRF needed.
+Bayes factors, power sensitivity and signal quality. Inputs (results/statistics/batch05_inputs/) are written by refresh.py
+and analysis/write_quality.py; no SNIRF needed.
 All secondary analyses are post hoc. No independent pseudo-pair inference.
 """
 import os
@@ -9,7 +9,7 @@ os.environ['OPENBLAS_NUM_THREADS']='1'; os.environ['OMP_NUM_THREADS']='1'
 from pathlib import Path
 import numpy as np, pandas as pd
 from scipy import stats, optimize, integrate
-R=Path(__file__).resolve().parent; I=R/'inputs'; O=R/'results'; O.mkdir(exist_ok=True)
+R=Path(__file__).resolve().parents[1]/'results'/'statistics'; I=R/'batch05_inputs'; O=R/'batch05'; O.mkdir(parents=True,exist_ok=True)
 SEED=20261124; NPERM=100000; NBOOT=20000
 FILMS=['Audio','Comedy','Horror']; MARKERS=['HbO','HbR']; MARGINS=[.0025,.005,.01,.02]; TAUS=[.005,.01,.02]
 def bh(p):

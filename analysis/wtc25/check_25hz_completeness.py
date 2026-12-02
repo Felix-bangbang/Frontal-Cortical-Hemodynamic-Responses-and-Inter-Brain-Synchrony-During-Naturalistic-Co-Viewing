@@ -2,21 +2,21 @@
 """Only report complete channel matrices with exact SCI-valid pair coverage."""
 from pathlib import Path
 import csv, numpy as np, pandas as pd
-ROOT=Path(__file__).resolve().parents[1]
-D=ROOT/'channel';O=ROOT/'status';O.mkdir(exist_ok=True)
+from wtc_config import META,NATIVE
+D=NATIVE/'channel';O=NATIVE/'status';O.mkdir(exist_ok=True)
 rows=[]
 for film in ('Audio','Comedy','Horror'):
  for marker in ('hbo','hbr'):
   for variant,n in (('raw92',46),('clean88',44)):
    done=0;invalid=[]
-   source=ROOT/'metadata'/('participants_sorted.csv' if variant=='raw92' else 'participants_motion_88.csv')
+   source=META/('participants_sorted.csv' if variant=='raw92' else 'participants_motion_88.csv')
    p=pd.read_csv(source)
    a=p[p.role=='A'].reset_index(drop=True)
    b=p[p.role=='B'].reset_index(drop=True)
    if len(a)!=n or len(b)!=n or not np.array_equal(a.dyad,b.dyad):
     raise RuntimeError(f'Invalid dyad ordering: {variant}')
-   basegood=np.load(ROOT/'metadata'/'good_92x24.npy')
-   p92=pd.read_csv(ROOT/'metadata'/'participants_sorted.csv')
+   basegood=np.load(META/'good_92x24.npy')
+   p92=pd.read_csv(META/'participants_sorted.csv')
    goodmap={pid:basegood[i] for i,pid in enumerate(p92.id)}
    for ch in range(24):
     path=D/f'{film}_{marker}_{variant}_ch{ch:02d}.npz'

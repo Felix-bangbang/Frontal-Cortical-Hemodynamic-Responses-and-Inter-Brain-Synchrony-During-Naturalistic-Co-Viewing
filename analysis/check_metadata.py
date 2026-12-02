@@ -1,4 +1,4 @@
-"""Check the metadata of the returned 25 Hz modules (C.NATIVE25/metadata) against the recordings, with the
+"""Check the metadata of the 25 Hz pipeline (metadata/) against the recordings, with the
 repository's own rules:
 
   participants_sorted.csv     id, dyad, group, role and Latin code from the file names (data.list_participants);
@@ -12,7 +12,7 @@ repository's own rules:
 
 Prints one line per check and stops with an error on the first mismatch.
 
-    python check_handover_metadata.py
+    python check_metadata.py
 """
 import json
 
@@ -26,7 +26,7 @@ import config as C
 from data import film_onsets, list_participants
 from motion import load_imu
 
-META = C.NATIVE25 / "metadata"
+META = C.META
 TOL = 1e-3          # seconds; marker times are stored to the microsecond in the metadata
 
 

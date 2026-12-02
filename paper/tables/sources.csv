@@ -1,0 +1,29 @@
+table,caption,source,printed_columns
+Table_1,Table 1,analysis/results/q1_isc.csv (raw),stimulus | mean_z ci_low ci_high | median_z | n_positive | rank_biserial | wilcoxon_q
+Table_S1,Table S1,analysis/results/q1_isc.csv,measure | stimulus | raw_z raw_ci_low raw_ci_high raw_q3 | gsr_z gsr_ci_low gsr_ci_high gsr_q3 | pc1_z pc1_ci_low pc1_ci_high pc1_q3
+Table_S9,Table S9,analysis/results/q1_isc.csv (HbR raw),stimulus | mean_z ci_low ci_high | n_positive n | wilcoxon_q | signflip_p
+Table_2,Table 2,"Q2_Official_PyWavelets25Hz.csv (raw92, 0 s); p and q: Monte_Carlo_1million_Precision_Check.csv (rawQ2)",stimulus | real | pseudo | delta ci_low ci_high | p_one_sided | p_two_sided | q3
+Table_S10,Table S10,"Q2_Official_PyWavelets25Hz.csv (raw92 HbR, 0 s); p, q: Monte_Carlo_1million_Precision_Check.csv",stimulus | real | pseudo | delta ci_low ci_high | p_two_sided | q3 | q6
+Table_3,Table 3,Q2_Official_PyWavelets25Hz.csv (raw92); 0 s q: Monte_Carlo_1million_Precision_Check.csv,stimulus | delta_0s q3_0s | delta_30s q3_30s | delta_60s q3_60s | delta_120s q3_120s
+Table_S2,Table S2,"Q2_Official_PyWavelets25Hz.csv (raw92); 0 s p, q: Monte_Carlo_1million_Precision_Check.csv",stimulus | trim_s | real | pseudo | delta ci_low ci_high | p_two_sided | q3 q6
+Table_4,Table 4,"Q3_Familiarity_All_Motion_Trim_25Hz.csv (HbO raw92, 0 s)",stimulus | friends_mean friends_median | strangers_mean strangers_median | delta ci_low ci_high | rank_biserial | p | q3
+Table_S5,Table S5,Q3_Familiarity_All_Motion_Trim_25Hz.csv (HbO raw92),stimulus | trim_s | delta ci_low ci_high | p | q3
+Table_S8,Table S8,"Q3_Familiarity_All_Motion_Trim_25Hz.csv (raw44, own_motion44, coupling44; 0 s)",stimulus | raw44_delta raw44_q3 raw44_ci_low raw44_ci_high | own_motion44_delta own_motion44_q3 own_motion44_ci_low own_motion44_ci_high | coupling44_delta coupling44_q3 coupling44_ci_low coupling44_ci_high
+Table_S13,Table S13,"Q3_Familiarity_All_Motion_Trim_25Hz.csv (HbR raw92, 0 s)",stimulus | friends_mean | strangers_mean | delta ci_low ci_high | p | q3
+Table_5,Table 5,Q4_25Hz_Rayleigh_MatchedPseudo_Motion.csv (hbo raw92),stimulus | angle_deg angle_ci_low angle_ci_high | Rbar R_ci_low R_ci_high | rayleigh_q3 | vtest_q3
+Table_S14,Table S14,Q4_25Hz_Rayleigh_MatchedPseudo_Motion.csv (hbr raw92),stimulus | angle_deg angle_ci_low angle_ci_high | Rbar R_ci_low R_ci_high | rayleigh_q3 | vtest_q3
+Table_S15,Table S15,Q4_25Hz_Rayleigh_MatchedPseudo_Motion.csv,specification | stimulus | angle_deg angle_ci_low angle_ci_high | Rbar R_ci_low R_ci_high | pseudo_mean_Rbar | rayleigh_q3 vtest_q3 | Rbar_vs_pseudo_q3 cosine_vs_pseudo_q3
+Table_S3,Table S3,Q2_Latin_Matched_25Hz.csv,measure | condition | delta ci_low ci_high | p_two_sided | q3 | q6
+Table_S4,Table S4,Q2_Sensitivity_CI.csv,specification | stimulus | hbo_delta hbo_ci_low hbo_ci_high hbo_q3 hbo_q6 hbo_q42 | hbr_delta hbr_ci_low hbr_ci_high hbr_q3 hbr_q6 hbr_q42
+Table_S6,Table S6,analysis/results/motion_isc.csv (HbO),measure | stimulus | unadjusted_z unadjusted_ci_low unadjusted_ci_high unadjusted_q3 | regressed_z regressed_ci_low regressed_ci_high regressed_q3
+Table_S12,Table S12,analysis/results/motion_isc.csv (HbR),measure | stimulus | unadjusted_z unadjusted_ci_low unadjusted_ci_high unadjusted_q3 | regressed_z regressed_ci_low regressed_ci_high regressed_q3
+Table_S7,Table S7,Q2_Unadjusted44_25Hz.csv; Q2_Official_PyWavelets25Hz.csv (clean88; 60 s q: Monte_Carlo clean60); Motion_Coupling_Adjusted_25Hz.csv (hbo),stimulus_trim | unchanged_delta unchanged_ci_low unchanged_ci_high unchanged_q3 unchanged_q6 | own_motion_delta own_motion_ci_low own_motion_ci_high own_motion_q3 own_motion_q6 | coupling_delta coupling_ci_low coupling_ci_high coupling_q3 coupling_q6
+Table_S11,Table S11,Q2_Unadjusted44_25Hz.csv; Q2_Official_PyWavelets25Hz.csv (clean88; 60 s q: Monte_Carlo clean60); Motion_Coupling_Adjusted_25Hz.csv (hbr),stimulus_trim | unchanged_delta unchanged_ci_low unchanged_ci_high unchanged_q3 unchanged_q6 | own_motion_delta own_motion_ci_low own_motion_ci_high own_motion_q3 own_motion_q6 | coupling_delta coupling_ci_low coupling_ci_high coupling_q3 coupling_q6
+Table_S16,Table S16,Quality_Group_Comparisons.csv,measure | friends | strangers | difference ci_low ci_high | q3
+Table_S17,Table S17,"Direct_Stimulus_Contrasts25Hz.csv (raw92, 0 s); p, q: Monte_Carlo_1million_Precision_Check.csv (raw_direct)",measure | contrast | delta ci_low ci_high | p_two_sided | q3 | q6
+Table_S18,Table S18,Q2_Within_Familiarity_25Hz.csv; Q2_Familiarity_Interaction_25Hz.csv,measure | stimulus | friends_delta friends_ci_low friends_ci_high friends_q3 | strangers_delta strangers_ci_low strangers_ci_high strangers_q3 | difference difference_ci_low difference_ci_high difference_q3
+Table_S19,Table S19,Rest_Talk_Slots_25Hz.csv,measure | block | null | real | pseudo | delta ci_low ci_high | q
+Table_S20,Table S20,"Film250_vs_Rest_25Hz.csv; p, q: Monte_Carlo_1million_Precision_Check.csv (matched46)",measure | stimulus | reference | delta ci_low ci_high | p_two_sided | q3 | q6
+Table_S21,Table S21,Effect_Uncertainty.csv (90% t CI); TOST_Margin_Sensitivity.csv (p_bonf6),question | measure | stimulus | ci90_t_low ci90_t_high | tost_p_bonf6_0.0025 | tost_p_bonf6_0.005 | tost_p_bonf6_0.01 | tost_p_bonf6_0.02
+Table_S22,Table S22,"Bayes_Factor_Sensitivity.csv; Power_Sensitivity.csv (Bonferroni3, 80% power)",question | measure | stimulus | bf10_default | bf10_min bf10_max | bf10_shift | mde_t | mde_rematch
+Table_S23,Table S23,Film250_Session_Shift_25Hz.csv,measure | contrast | real_change real_ci_low real_ci_high real_q3 | real_minus_pseudo_change rmp_ci_low rmp_ci_high rmp_q3 | friends_minus_strangers fms_ci_low fms_ci_high fms_q3

@@ -1,29 +1,28 @@
 """Every table of the manuscript (Tables 1-5) and supplement (Tables S1-S23) as a CSV in the paper's row order,
 with each printed number as an unrounded column, read from the repository outputs (no statistics computed here).
 
-Writes tables/<name>.csv and tables/layout.json (which columns fill each printed cell, in printed order; used by
-check_manuscript.py).
+Writes tables/<name>.csv, tables/text_values.csv (numbers quoted in the running text, with their source) and
+tables/sources.csv (the output files each table is read from).
 
     python make_tables.py
 """
-import json
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-H = ROOT / "Reviewer_Revision_25Hz_Handover"
+R = ROOT / "analysis" / "results"
 OUT = Path(__file__).resolve().parent / "tables"
 OUT.mkdir(exist_ok=True)
 rd = pd.read_csv
-Q1 = rd(ROOT / "analysis/results/q1_isc.csv")
-MI = rd(ROOT / "analysis/results/motion_isc.csv")
-Q2O = rd(H / "01_native25/official_results/Q2_Official_PyWavelets25Hz.csv")
-DIR = rd(H / "01_native25/official_results/Direct_Stimulus_Contrasts25Hz.csv")
-SENS = rd(H / "02_spatial25/results/WTC_official_25Hz/Q2_Sensitivity_CI.csv")
-U = H / "04_statistics/updated_results"
-B5 = H / "04_statistics/batch05/results"
+Q1 = rd(R / "q1_isc.csv")
+MI = rd(R / "motion_isc.csv")
+Q2O = rd(R / "native25/official_results/Q2_Official_PyWavelets25Hz.csv")
+DIR = rd(R / "native25/official_results/Direct_Stimulus_Contrasts25Hz.csv")
+SENS = rd(R / "spatial25/WTC_official_25Hz/Q2_Sensitivity_CI.csv")
+U = R / "statistics/updated_results"
+B5 = R / "statistics/batch05"
 MC, LAT, Q3F = rd(U / "Monte_Carlo_1million_Precision_Check.csv"), rd(U / "Q2_Latin_Matched_25Hz.csv"), rd(U / "Q3_Familiarity_All_Motion_Trim_25Hz.csv")
 UN44, CPL, RAY = rd(U / "Q2_Unadjusted44_25Hz.csv"), rd(U / "Motion_Coupling_Adjusted_25Hz.csv"), rd(U / "Q4_25Hz_Rayleigh_MatchedPseudo_Motion.csv")
 WF, INT, RTS = rd(U / "Q2_Within_Familiarity_25Hz.csv"), rd(U / "Q2_Familiarity_Interaction_25Hz.csv"), rd(U / "Rest_Talk_Slots_25Hz.csv")
@@ -34,7 +33,7 @@ BF, POW = rd(B5 / "Bayes_Factor_Sensitivity.csv"), rd(B5 / "Power_Sensitivity.cs
 FILMS = ["Audio", "Comedy", "Horror"]
 SHOW = {"Audio": "Audio", "Comedy": "Comic", "Horror": "Horror", "all films": "All conditions"}
 TRIMS = [0, 30, 60, 120]
-layout = {}
+sources = []
 
 
 def one(frame, **sel):
@@ -47,10 +46,11 @@ def one(frame, **sel):
 
 
 def table(name, caption, rows, cells, source):
-    """rows: list of dicts (labels + numbers); cells: printed columns, each a label name or a list of number names."""
+    """rows: list of dicts (labels + numbers) in printed order; cells: the printed columns, each a label or the numbers it shows."""
     df = pd.DataFrame(rows)
     df.to_csv(OUT / f"{name}.csv", index=False, float_format="%.12g")
-    layout[name] = dict(caption=caption, cells=cells, source=source)
+    sources.append(dict(table=name, caption=caption.rstrip('.'), source=source,
+                        printed_columns=' | '.join(c if isinstance(c, str) else ' '.join(c) for c in cells)))
 
 
 def mc(family, marker, condition, null=None):
@@ -342,7 +342,7 @@ table("Table_S23", "Table S23.", rows, ["measure", "contrast", ["real_change", "
 # ---- numbers in the running text -------------------------------------------------------------------------------
 QS = rd(B5 / "Quality_Summary.csv")
 QP = rd(B5 / "Quality_Participant_Level.csv")
-VAR = rd(H / "02_spatial25/results/Spatial_Variance_Removed_25Hz.csv")
+VAR = rd(R / "spatial25/Spatial_Variance_Removed_25Hz.csv")
 q1 = lambda m, f, k="mean_isc": one(Q1, chromophore=m, version="raw", film=f)[k]
 q2 = lambda m, f: one(Q2O, version="raw92", marker=m, trim_s=0, film=f)
 q3f = lambda m, v, t, f: one(Q3F, marker=m, version=v, trim_s=t, film=f)
@@ -441,5 +441,5 @@ assert rd(U / "IMU_RealPseudo_25Hz.csv").query("trim_s == 0").q_fdr.max() < .001
 pd.DataFrame([dict(document=d, text=t, value_index=i, value=v, source=src) for d, t, vals, src in TEXT for i, v in enumerate(vals)]) \
   .to_csv(OUT / "text_values.csv", index=False, float_format="%.12g")
 
-(OUT / "layout.json").write_text(json.dumps(layout, indent=1))
-print("wrote", len(layout), "tables to", OUT)
+pd.DataFrame(sources).to_csv(OUT / "sources.csv", index=False)
+print("wrote", len(sources), "tables to", OUT)

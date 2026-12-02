@@ -9,9 +9,9 @@ from pathlib import Path
 import numpy as np,pandas as pd
 from scipy.stats import wilcoxon
 from statsmodels.stats.multitest import multipletests
-from config import FILMS
-ROOT=Path(__file__).resolve().parents[1];CACHE=ROOT/'cache';OUT=ROOT/'results';OUT.mkdir(exist_ok=True)
-P=pd.read_csv(ROOT/'metadata/participants_sorted.csv');GOOD=np.load(ROOT/'metadata/good_92x24.npy');N=len(P);DI=P.dyad.to_numpy();G=P.group.to_numpy();ALLOWED=DI[:,None]!=DI[None,:]
+from wtc_config import FILMS,META,SPATIAL,WORK
+CACHE=WORK/'spatial25_cache';OUT=SPATIAL;OUT.mkdir(parents=True,exist_ok=True)
+P=pd.read_csv(META/'participants_sorted.csv');GOOD=np.load(META/'good_92x24.npy');N=len(P);DI=P.dyad.to_numpy();G=P.group.to_numpy();ALLOWED=DI[:,None]!=DI[None,:]
 assert len(P)==92 and len(set(DI))==46 and all((CACHE/f'{p.id}.npz').exists() for p in P.itertuples())
 D=pd.unique(DI);di=np.array([list(D).index(k) for k in DI]);groups=np.array([G[np.flatnonzero(DI==d)[0]] for d in D]);rng=np.random.default_rng(20261124)
 # counts per original dyad; same draws in all analyses.

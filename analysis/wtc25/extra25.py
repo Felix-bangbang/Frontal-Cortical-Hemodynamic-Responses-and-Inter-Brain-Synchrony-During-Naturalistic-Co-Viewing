@@ -13,8 +13,8 @@ import numpy as np
 import pandas as pd
 from scipy import fft
 from scipy.ndimage import convolve1d
-ROOT=Path(__file__).resolve().parents[1]
-CACHE=ROOT/'cache'; META=ROOT/'metadata'; OUT=ROOT/'extra25_channels'; RES=ROOT/'extra25_results'
+from wtc_config import META,NATIVE,WORK,snirf
+CACHE=WORK/'native25_cache'; OUT=NATIVE/'extra25_channels'; RES=NATIVE/'extra25_results'
 P=pd.read_csv(META/'participants_sorted.csv'); Q=pd.read_csv(META/'participants_motion_88.csv')
 M=pd.read_csv(META/'segment_metadata_new.csv'); GOOD=np.load(META/'good_92x24.npy')
 FILMS=('Audio','Comedy','Horror'); BLOCKS=('Rest1','Film1','Talk1','Film2','Talk2','Film3','Rest2')
@@ -41,7 +41,7 @@ def prepare_one(k,kind):
     p=(P if kind=='rest' else Q).iloc[k]; pid=p.id
     dest=CACHE/f'extra_{kind}_people'/f'{pid}.npz'
     if dest.exists(): return pid
-    path=ROOT/'raw'/f'{p.dyad}_{"215" if p.role=="A" else "330"}_{p.latin}.snirf'
+    path=snirf(p)
     fs=float(M[M.id==pid].fs_original.iloc[0]); assert abs(fs-FS)<.01
     result={}
     if kind=='motion':

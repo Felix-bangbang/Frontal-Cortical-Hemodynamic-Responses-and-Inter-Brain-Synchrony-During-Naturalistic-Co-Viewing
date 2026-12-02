@@ -1,11 +1,19 @@
-"""All analysis settings in one place. Every other script imports this file as C."""
+"""Settings and folders of the 25 Hz wavelet scripts in analysis/wtc25/ (imported as C by coherence.py)."""
 from pathlib import Path
 
 # --- folders --------------------------------------------------------------------
-HERE = Path(__file__).resolve().parent
-DATA = HERE.parent / "Data"            # contains friend/ and stranger/ folders of .snirf files
-RESULTS = HERE / "results"             # every output is written here
-EXCLUDE_DYADS: list = []               # e.g. ["friend_07"]; empty = analyse all dyads
+ANALYSIS = Path(__file__).resolve().parents[1]
+DATA = ANALYSIS.parent / "Data"        # friend/ and stranger/ folders of .snirf files
+META = ANALYSIS / "metadata"           # participants, block boundaries, film lengths, SCI channel mask
+NATIVE = ANALYSIS / "results" / "native25"
+SPATIAL = ANALYSIS / "results" / "spatial25"
+WORK = ANALYSIS / "work"               # participant-level caches and chunk files; stay local (.gitignore)
+
+
+def snirf(p):
+    """Recording of participant row p (group, dyad, role, latin)."""
+    return DATA / p.group / f'{p.dyad}_{"215" if p.role == "A" else "330"}_{p.latin}.snirf'
+
 
 # --- preprocessing --------------------------------------------------------------
 SCI_MIN = 0.7            # channels with scalp coupling index below this are dropped

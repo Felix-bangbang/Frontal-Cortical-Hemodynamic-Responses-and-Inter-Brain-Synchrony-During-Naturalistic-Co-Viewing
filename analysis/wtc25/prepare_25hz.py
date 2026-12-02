@@ -15,9 +15,8 @@ from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor,as_completed
 import numpy as np,pandas as pd,mne
 from mne.preprocessing.nirs import optical_density,scalp_coupling_index,temporal_derivative_distribution_repair,beer_lambert_law
-ROOT=Path(__file__).resolve().parents[1]
-SOURCE=ROOT/'metadata'
-CACHE=ROOT/'cache';CACHE.mkdir(exist_ok=True)
+from wtc_config import META as SOURCE,WORK,snirf
+CACHE=WORK/'native25_cache';CACHE.mkdir(parents=True,exist_ok=True)
 PART=pd.read_csv(SOURCE/'participants_sorted.csv');META=pd.read_csv(SOURCE/'segment_metadata_new.csv')
 FILMS=('Audio','Comedy','Horror');LATIN={1:['Comedy','Audio','Horror'],2:['Comedy','Horror','Audio'],3:['Horror','Comedy','Audio'],4:['Audio','Comedy','Horror'],5:['Horror','Audio','Comedy'],6:['Audio','Horror','Comedy']}
 FS=25.;NCHAN=24
@@ -51,7 +50,7 @@ def make_motion_pred(path,meta):
  return fr,lag
 
 def job(k):
- p=PART.iloc[k];pid=p['id'];start=time.monotonic();role=p.role;path=ROOT/'raw'/f'{p.dyad}_{"215" if role=="A" else "330"}_{p.latin}.snirf'
+ p=PART.iloc[k];pid=p['id'];start=time.monotonic();role=p.role;path=snirf(p)
  out=CACHE/'people'/f'{pid}.npz';out.parent.mkdir(exist_ok=True)
  if out.exists():return pid,0
  raw=mne.io.read_raw_snirf(str(path),preload=True,verbose='ERROR');fs=float(raw.info['sfreq'])

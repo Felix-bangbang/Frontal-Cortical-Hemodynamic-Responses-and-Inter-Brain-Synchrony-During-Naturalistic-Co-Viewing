@@ -4,9 +4,9 @@ from pathlib import Path
 import itertools,sys
 import numpy as np,pandas as pd
 from scipy import stats
-R=Path(__file__).parent;sys.path.insert(0,str(R/'batch05'));import run_batch05 as u
-P=R.parent;NR=P/'01_native25';SR=P/'02_spatial25';O=R/'updated_results'; F=['Audio','Comedy','Horror'];MKS=['hbo','hbr'];T=[0,30,60,120];
-A=pd.read_csv(NR/'metadata/participants_sorted.csv').query('role=="A"').reset_index(drop=True);A44=pd.read_csv(NR/'metadata/participants_motion_88.csv').query('role=="A"').reset_index(drop=True);ids=A.dyad.to_numpy();idx44=np.array([list(ids).index(i) for i in A44.dyad]);N=1000000; raw={};clean={};mot={};rest={};rng=np.random.default_rng(20261126)
+R=Path(__file__).resolve().parent;sys.path.insert(0,str(R));import run_batch05 as u
+META=R.parent/'metadata';NR=R.parent/'results'/'native25';O=R.parent/'results'/'statistics'/'updated_results'; F=['Audio','Comedy','Horror'];MKS=['hbo','hbr'];T=[0,30,60,120];
+A=pd.read_csv(META/'participants_sorted.csv').query('role=="A"').reset_index(drop=True);A44=pd.read_csv(META/'participants_motion_88.csv').query('role=="A"').reset_index(drop=True);ids=A.dyad.to_numpy();idx44=np.array([list(ids).index(i) for i in A44.dyad]);N=1000000; raw={};clean={};mot={};rest={};rng=np.random.default_rng(20261126)
 for m,f in itertools.product(MKS,F):
  raw[m,f]=np.load(NR/'official_results'/f'raw92_{m}_{f}_matrix_25Hz.npz')['wtc'];clean[m,f]=np.load(NR/'official_results'/f'clean88_{m}_{f}_matrix_25Hz.npz')['wtc']
 for f in F:mot[f]=np.load(NR/'extra25_results'/f'motion_{f}_imu_clean88_25Hz.npz')['matrix']

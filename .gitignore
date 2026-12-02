@@ -14,10 +14,8 @@ Data
 .vscode/
 .idea/
 
-# reviewer-revision handover: participant-level signals and recordings stay local
-Reviewer_Revision_25Hz_Handover/*/raw/
-Reviewer_Revision_25Hz_Handover/*/cache*/
-Reviewer_Revision_25Hz_Handover/*/chunks/
+# participant-level caches and chunk files of the 25 Hz pipeline stay local
+analysis/work/
 
 # local working copies
 Return_to_collaborator/

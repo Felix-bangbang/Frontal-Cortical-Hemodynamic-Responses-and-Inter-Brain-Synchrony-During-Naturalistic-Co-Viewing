@@ -4,7 +4,7 @@ the number of channels kept (SCI >= C.SCI_MIN).
 
 Writes results/quality.csv (one row per participant: id, group, role, latin, channels_kept, sci_median,
 sci_<source>_<detector> for the 24 channels), the input of the signal-quality summaries and group
-comparisons (Supplementary Table S16; Reviewer_Revision_25Hz_Handover/04_statistics).
+comparisons (Supplementary Table S16; statistics/run_batch05.py).
 
     python write_quality.py
 """

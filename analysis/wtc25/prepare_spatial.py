@@ -14,10 +14,9 @@ import argparse,time
 from concurrent.futures import ProcessPoolExecutor,as_completed
 import numpy as np,pandas as pd,mne
 from mne.preprocessing.nirs import optical_density,scalp_coupling_index,temporal_derivative_distribution_repair,beer_lambert_law
-from extract_snirf import extract
-from config import FILMS,LATIN
-ROOT=Path(__file__).resolve().parents[1];CACHE=ROOT/'cache';CACHE.mkdir(exist_ok=True)
-PART=pd.read_csv(ROOT/'metadata/participants_sorted.csv');META=pd.read_csv(ROOT/'metadata/segment_metadata_new.csv');GOOD=np.load(ROOT/'metadata/good_92x24.npy')
+from wtc_config import FILMS,LATIN,META as METADIR,WORK,snirf
+CACHE=WORK/'spatial25_cache';CACHE.mkdir(parents=True,exist_ok=True)
+PART=pd.read_csv(METADIR/'participants_sorted.csv');META=pd.read_csv(METADIR/'segment_metadata_new.csv');GOOD=np.load(METADIR/'good_92x24.npy')
 FS=25.;CHANNELS=24
 
 def film_lengths():
@@ -46,7 +45,7 @@ def spatial(sig,good):
 def one(k):
     p=PART.iloc[k];pid=p.id;out=CACHE/f'{pid}.npz';t=time.monotonic()
     if out.exists():return pid,0
-    path=ROOT/'raw'/f'{p.dyad}_{"215" if p.role=="A" else "330"}_{p.latin}.snirf'
+    path=snirf(p)
     raw=mne.io.read_raw_snirf(str(path),preload=True,verbose='ERROR');fs=float(raw.info['sfreq']);assert abs(fs-FS)<.01
     od=optical_density(raw,verbose='ERROR');sci=scalp_coupling_index(od,verbose='ERROR');od=temporal_derivative_distribution_repair(od,verbose='ERROR')
     hb=beer_lambert_law(od,ppf=6)
@@ -70,8 +69,7 @@ def one(k):
     return pid,round(time.monotonic()-t,2)
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--zip-dir',type=Path,required=True);ap.add_argument('--workers',type=int,default=3);ap.add_argument('--limit',type=int,default=0);args=ap.parse_args()
-    if len(list((ROOT/'raw').glob('*.snirf')))!=92:extract(args.zip_dir,ROOT/'raw')
+    ap=argparse.ArgumentParser();ap.add_argument('--workers',type=int,default=3);ap.add_argument('--limit',type=int,default=0);args=ap.parse_args()
     todo=[i for i,p in enumerate(PART.itertuples()) if not (CACHE/f'{p.id}.npz').exists()][:args.limit or None];t=time.monotonic()
     print('PENDING',len(todo),flush=True)
     with ProcessPoolExecutor(max_workers=args.workers) as pool:

@@ -1,13 +1,15 @@
-"""Settings for the scripts in analysis/. Every script imports this file as C. The wavelet settings of the 25 Hz
-pipeline are in ../Reviewer_Revision_25Hz_Handover/*/code/config.py."""
+"""Settings for the scripts in analysis/. Every script imports this file as C. The wavelet scripts in wtc25/ use
+wtc25/wtc_config.py."""
 from pathlib import Path
 
 # --- folders --------------------------------------------------------------------
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "Data"            # contains friend/ and stranger/ folders of .snirf files
 RESULTS = HERE / "results"             # every output is written here
-# outputs of the 25 Hz pipeline (channel-averaged A x B matrices, metadata)
-NATIVE25 = HERE.parent / "Reviewer_Revision_25Hz_Handover" / "01_native25"
+META = HERE / "metadata"                   # participants, block boundaries, film lengths, SCI channel mask
+NATIVE = RESULTS / "native25"              # native 25 Hz WTC, phase, rest / talk / film slots, IMU coherence
+SPATIAL = RESULTS / "spatial25"            # spatial / frequency / window checks and 25 Hz ISC
+STATS = RESULTS / "statistics"             # statistics/*.py
 EXCLUDE_DYADS: list = []               # e.g. ["friend_07"]; empty = analyse all dyads
 
 # --- preprocessing --------------------------------------------------------------

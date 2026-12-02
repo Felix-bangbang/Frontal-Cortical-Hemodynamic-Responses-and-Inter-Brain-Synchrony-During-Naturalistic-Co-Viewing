@@ -15,9 +15,10 @@ from concurrent.futures import ProcessPoolExecutor,as_completed
 import numpy as np,pandas as pd
 from scipy import fft
 from scipy.ndimage import convolve1d
-BASE=Path(__file__).resolve().parents[1];SRC=Path(__file__).resolve().parent;sys.path.insert(0,str(SRC))
+SRC=Path(__file__).resolve().parent;sys.path.insert(0,str(SRC))
+from wtc_config import META,NATIVE,WORK
 import coherence, pywt
-CACHE=BASE/'cache';OUT=BASE/'channel';OUT.mkdir(parents=True,exist_ok=True)
+CACHE=WORK/'native25_cache';OUT=NATIVE/'channel';OUT.mkdir(parents=True,exist_ok=True)
 FS=25.;TRIMS=np.array([0,30,60,120],int)
 SC=coherence.scales(FS)
 INV=(1/SC)[:,None].astype(np.float32)
@@ -55,9 +56,9 @@ def fast_batch(Wa,Sa,Wb,Sb):
 
 def get_participants(analysis):
  if analysis=='raw92':
-  p=pd.read_csv(BASE/'metadata'/'participants_sorted.csv');good=np.load(CACHE/'good_92x24.npy')
+  p=pd.read_csv(META/'participants_sorted.csv');good=np.load(CACHE/'good_92x24.npy')
  else:
-  p=pd.read_csv(BASE/'metadata'/'participants_motion_88.csv');good=np.load(CACHE/'good_88x24.npy')
+  p=pd.read_csv(META/'participants_motion_88.csv');good=np.load(CACHE/'good_88x24.npy')
  a=np.flatnonzero(p.role=='A');b=np.flatnonzero(p.role=='B');assert len(a)==len(b) and np.all(p.dyad.values[a]==p.dyad.values[b]);return p,good,a,b
 
 def cwt_auto(x):

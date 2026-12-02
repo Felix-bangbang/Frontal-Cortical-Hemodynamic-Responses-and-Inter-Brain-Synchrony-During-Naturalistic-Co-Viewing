@@ -1,5 +1,5 @@
 """Q1 pseudo-dyad ISC at 25 Hz (Table 1, Supplementary Tables S1 and S9), from the spatial module's ISC run
-(../Reviewer_Revision_25Hz_Handover/02_spatial25/code/q1_spatial.py): one 92 x 92 channel-averaged ISC matrix per
+(wtc25/q1_spatial.py): one 92 x 92 channel-averaged ISC matrix per
 film, chromophore and version (raw, GSR, PC1), its 20,000 intact-dyad bootstrap draws, and its Wilcoxon tests.
 
 Adds, from the same matrices and draws: median participant ISC, matched rank-biserial r, the sign-flip p
@@ -19,7 +19,7 @@ from scipy import stats as st
 import config as C
 from stats import sign_flips, signflip_p
 
-Q1 = C.HERE.parent / "Reviewer_Revision_25Hz_Handover" / "02_spatial25" / "results"
+Q1 = C.SPATIAL
 
 
 def describe(person):

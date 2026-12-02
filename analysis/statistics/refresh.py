@@ -4,10 +4,10 @@ from pathlib import Path
 import sys,itertools,zipfile
 import numpy as np,pandas as pd
 from scipy import stats
-ROOT=Path(__file__).parent; sys.path.insert(0,str(ROOT/'batch05'));import run_batch05 as u
-P=ROOT.parent; NR=P/'01_native25'; SR=P/'02_spatial25'; O=ROOT/'updated_results';O.mkdir(exist_ok=True)
+ROOT=Path(__file__).resolve().parent; sys.path.insert(0,str(ROOT));import run_batch05 as u
+A_=ROOT.parent; META=A_/'metadata'; NR=A_/'results'/'native25'; SR=A_/'results'/'spatial25'; ST=A_/'results'/'statistics'; O=ST/'updated_results';O.mkdir(parents=True,exist_ok=True)
 N=100000;B=20000;rng=np.random.default_rng(20261125);F=['Audio','Comedy','Horror'];MKS=['hbo','hbr'];T=[0,30,60,120];groups=['friend','stranger']
-ppl={v:pd.read_csv(NR/'metadata'/f) for v,f in [('raw92','participants_sorted.csv'),('clean88','participants_motion_88.csv')]}; A={v:x[x.role=='A'].reset_index(drop=True) for v,x in ppl.items()};ids={v:a.dyad.to_numpy(str) for v,a in A.items()};gg={v:a.group.to_numpy() for v,a in A.items()};oo={v:a.latin.to_numpy() for v,a in A.items()};ix44=np.array([list(ids['raw92']).index(d) for d in ids['clean88']]);good=np.load(NR/'metadata/good_92x24.npy'); assert np.array_equal(good,np.load(SR/'metadata/good_92x24.npy'));assert ppl['raw92'].id.equals(pd.read_csv(SR/'metadata/participants_sorted.csv').id)
+ppl={v:pd.read_csv(META/f) for v,f in [('raw92','participants_sorted.csv'),('clean88','participants_motion_88.csv')]}; A={v:x[x.role=='A'].reset_index(drop=True) for v,x in ppl.items()};ids={v:a.dyad.to_numpy(str) for v,a in A.items()};gg={v:a.group.to_numpy() for v,a in A.items()};oo={v:a.latin.to_numpy() for v,a in A.items()};ix44=np.array([list(ids['raw92']).index(d) for d in ids['clean88']]);good=np.load(META/'good_92x24.npy'); assert np.array_equal(good,np.load(META/'good_92x24.npy'));assert ppl['raw92'].id.equals(pd.read_csv(META/'participants_sorted.csv').id)
 mask={'raw92':good,'clean88':good[[list(ppl['raw92'].id).index(i) for i in ppl['clean88'].id]]};audit=[];native={};extra={};rest={};motion={};diff=[]
 def check(paths,key,v,merged,kind,label,nfeat,imu=False):
  a=mask[v][ppl[v].role=='A'];b=mask[v][ppl[v].role=='B']; n=len(a)
@@ -23,7 +23,7 @@ def check(paths,key,v,merged,kind,label,nfeat,imu=False):
 for v,m,f in itertools.product(ppl,MKS,F):
  z=np.load(NR/'official_results'/f'{v}_{m}_{f}_matrix_25Hz.npz',allow_pickle=True);assert np.array_equal(z['dyads'],ids[v]);native[v,m,f]=check([NR/'channel'/f'{f}_{m}_{v}_ch{k:02}.npz' for k in range(24)],'wtc',v,z['wtc'],'native',f'{v}_{m}_{f}',4)
  z=np.load(NR/'extra25_results'/f'phase_{f}_{m}_{v}_25Hz.npz');extra[v,m,f]=check([NR/'extra25_channels'/f'phase_{f}_{m}_{v}_ch{k:02}.npz' for k in range(24)],'matrix',v,z['matrix'],'phase',f'{v}_{m}_{f}',19);assert np.max(abs(extra[v,m,f][7:].sum(axis=0)-1))<5e-6
-sp=np.load(SR/'results/WTC_official_25Hz/Q2_matrices.npz');snames=['full_50s','full_100s','full_150s','full_block']; a=good[ppl['raw92'].role=='A'];b=good[ppl['raw92'].role=='B'];counts=a.astype(int)@b.astype(int).T
+sp=np.load(SR/'WTC_official_25Hz/Q2_matrices.npz');snames=['full_50s','full_100s','full_150s','full_block']; a=good[ppl['raw92'].role=='A'];b=good[ppl['raw92'].role=='B'];counts=a.astype(int)@b.astype(int).T
 for m,f,v in itertools.product(MKS,F,['raw','gsr','pc1','sub08']):
  total=np.zeros((4,46,46));
  for k in range(24):
@@ -104,13 +104,13 @@ pdph=pd.DataFrame(ph)
 for c in ['rayleigh_p','vtest_p','R_p_two','cos_p_two']:
  pdph[c+'_q3']=pdph.groupby(['version','marker'])[c].transform(u.bh);pdph[c+'_q6']=pdph.groupby('version')[c].transform(u.bh)
 pdph.to_csv(O/'Q4_25Hz_Rayleigh_MatchedPseudo_Motion.csv',index=False);save('Q4_25Hz_Phase_Contrasts',phase_metrics,['version','marker']);save('Q4_25Hz_Phase_Familiarity',pfam,['version','marker']);print('PHASE updated',flush=True)
-# Reuse original Batch05 statistical code with the returned official matrices.
-b5=ROOT/'batch05';(b5/'inputs').mkdir(parents=True,exist_ok=True);(b5/'results').mkdir(exist_ok=True)
+# Inputs of run_batch05.py: the 25 Hz matrices, channel quality and the SCI mask.
+b5=ST/'batch05_inputs';b5.mkdir(parents=True,exist_ok=True)
 import shutil
-shutil.copy2(P.parent/'analysis'/'results'/'quality.csv',b5/'inputs'/'quality.csv');shutil.copy2(NR/'metadata'/'good_92x24.npy',b5/'inputs'/'good_92x24.npy')  # quality.csv: analysis/write_quality.py
-assert np.array_equal(np.load(b5/'inputs/good_92x24.npy'),good)
+shutil.copy2(A_/'results'/'quality.csv',b5/'quality.csv');shutil.copy2(META/'good_92x24.npy',b5/'good_92x24.npy')  # quality.csv: analysis/write_quality.py
+assert np.array_equal(np.load(b5/'good_92x24.npy'),good)
 d={'dyads46':ids['raw92'],'dyads44':ids['clean88']}
 for m,f in itertools.product(MKS,F):
  name='HbO' if m=='hbo' else 'HbR';D=extra['raw92',m,f];d.update({f'{name}_{f}_full':native['raw92',m,f][0],f'{name}_{f}_imu_raw0':native['raw92',m,f][0][np.ix_(ix44,ix44)],f'{name}_{f}_imu_clean0':native['clean88',m,f][0],f'{name}_{f}_imu_clean60':native['clean88',m,f][2],f'{name}_{f}_phase':np.arctan2(D[1],D[0])})
-np.savez_compressed(b5/'inputs/matrices.npz',**d)
+np.savez_compressed(b5/'matrices.npz',**d)
 print('READY batch5 refresh',flush=True)

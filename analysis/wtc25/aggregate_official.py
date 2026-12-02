@@ -9,14 +9,14 @@ import os, json, argparse
 import numpy as np
 import pandas as pd
 from statsmodels.stats.multitest import multipletests
-ROOT=Path(__file__).resolve().parents[1]
+from wtc_config import META,NATIVE
 F=('Audio','Comedy','Horror');MARKERS=('hbo','hbr');VERSIONS=('raw92','clean88')
 TRIMS=(0,30,60,120)
-OUT=ROOT/'official_results'
+OUT=NATIVE/'official_results'
 OUT.mkdir(exist_ok=True)
 
 def ppl(version):
-    df=pd.read_csv(ROOT/'metadata'/('participants_sorted.csv' if version=='raw92' else 'participants_motion_88.csv'))
+    df=pd.read_csv(META/('participants_sorted.csv' if version=='raw92' else 'participants_motion_88.csv'))
     a=df[df.role=='A'].reset_index(drop=True)
     b=df[df.role=='B'].reset_index(drop=True)
     assert len(a)==len(b) and np.array_equal(a.dyad,b.dyad)
@@ -28,7 +28,7 @@ def aggregate(film,marker,version):
     s=np.zeros((4,n,n),dtype=np.float64)
     count=np.zeros((4,n,n),dtype=np.uint16)
     for ch in range(24):
-        path=ROOT/'channel'/f'{film}_{marker}_{version}_ch{ch:02d}.npz'
+        path=NATIVE/'channel'/f'{film}_{marker}_{version}_ch{ch:02d}.npz'
         if not path.is_file():raise FileNotFoundError(f'Incomplete channel coverage: {path}')
         with np.load(path,allow_pickle=False) as z: v=z['wtc']
         if v.shape!=(4,n,n):raise RuntimeError(f'Invalid matrix shape {path}: {v.shape}')

@@ -14,7 +14,7 @@ import pywt
 from scipy import fft
 from scipy.ndimage import convolve1d
 
-import config as C
+import wtc_config as C
 
 OMEGA0 = 6.0                                                      # standard Morlet wavelet
 WAVELET = f"cmor2.0-{OMEGA0 / (2 * np.pi):.4f}"                   # PyWavelets name for it

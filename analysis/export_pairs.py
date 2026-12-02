@@ -29,8 +29,8 @@ import pandas as pd
 
 import config as C
 
-N25 = C.NATIVE25
-SPATIAL = C.HERE.parent / "Reviewer_Revision_25Hz_Handover" / "02_spatial25" / "results"
+N25 = C.NATIVE
+SPATIAL = C.SPATIAL
 OUT = C.RESULTS / "pairs"
 TRIMS = [0, 30, 60, 120]
 MARKERS = {"hbo": "HbO", "hbr": "HbR"}

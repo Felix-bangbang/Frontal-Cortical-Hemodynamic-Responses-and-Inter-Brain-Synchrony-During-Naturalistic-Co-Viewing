@@ -10,8 +10,8 @@ import time,sys,argparse,traceback
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor,as_completed
 import numpy as np
-from wtc25_core import BASE,CACHE,OUT,TRIMS,get_participants,cwt_auto,fast_batch
-CHUNKDIR=BASE/'chunks';CHUNKDIR.mkdir(exist_ok=True)
+from wtc25_core import WORK,CACHE,OUT,TRIMS,get_participants,cwt_auto,fast_batch
+CHUNKDIR=WORK/'native25_chunks';CHUNKDIR.mkdir(exist_ok=True)
 
 def task(film,typ,analysis,ch,r0,r1):
  outfile=CHUNKDIR/f'{film}_{typ}_{analysis}_ch{ch:02d}_rows{r0:02d}-{r1:02d}.npz'
