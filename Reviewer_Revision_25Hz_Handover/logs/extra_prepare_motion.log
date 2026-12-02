@@ -1,0 +1,100 @@
+{
+  "python": "3.12.13 (main, Jun 11 2026, 03:55:21) [Clang 22.1.3 ]",
+  "PyWavelets": "1.8.0",
+  "pywt_path": "/Users/mark/Hyperscanning_Frontiers/.venv/lib/python3.12/site-packages/pywt/__init__.py",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "pandas": "3.0.2",
+  "mne": "1.12.1",
+  "acquisition_Hz": 25,
+  "analysis_Hz": 25,
+  "official_CWT_import_verified": true
+}
+PREP motion 1 88 friend_01_B
+PREP motion 2 88 friend_03_B
+PREP motion 3 88 friend_01_A
+PREP motion 4 88 friend_02_B
+PREP motion 5 88 friend_02_A
+PREP motion 6 88 friend_03_A
+PREP motion 7 88 friend_04_A
+PREP motion 8 88 friend_05_B
+PREP motion 9 88 friend_04_B
+PREP motion 10 88 friend_05_A
+PREP motion 11 88 friend_06_A
+PREP motion 12 88 friend_06_B
+PREP motion 13 88 friend_07_A
+PREP motion 14 88 friend_08_A
+PREP motion 15 88 friend_07_B
+PREP motion 16 88 friend_08_B
+PREP motion 17 88 friend_09_A
+PREP motion 18 88 friend_09_B
+PREP motion 19 88 friend_10_A
+PREP motion 20 88 friend_10_B
+PREP motion 21 88 friend_11_A
+PREP motion 22 88 friend_12_A
+PREP motion 23 88 friend_11_B
+PREP motion 24 88 friend_12_B
+PREP motion 25 88 friend_13_A
+PREP motion 26 88 friend_13_B
+PREP motion 27 88 friend_14_A
+PREP motion 28 88 friend_14_B
+PREP motion 29 88 friend_15_A
+PREP motion 30 88 friend_16_A
+PREP motion 31 88 friend_15_B
+PREP motion 32 88 friend_16_B
+PREP motion 33 88 friend_17_A
+PREP motion 34 88 friend_17_B
+PREP motion 35 88 friend_19_A
+PREP motion 36 88 friend_18_A
+PREP motion 37 88 friend_18_B
+PREP motion 38 88 friend_19_B
+PREP motion 39 88 friend_20_B
+PREP motion 40 88 friend_20_A
+PREP motion 41 88 friend_21_A
+PREP motion 42 88 friend_21_B
+PREP motion 43 88 friend_22_A
+PREP motion 44 88 stranger_01_A
+PREP motion 45 88 friend_22_B
+PREP motion 46 88 stranger_02_B
+PREP motion 47 88 stranger_02_A
+PREP motion 48 88 stranger_01_B
+PREP motion 49 88 stranger_03_A
+PREP motion 50 88 stranger_03_B
+PREP motion 51 88 stranger_04_A
+PREP motion 52 88 stranger_04_B
+PREP motion 53 88 stranger_05_A
+PREP motion 54 88 stranger_06_A
+PREP motion 55 88 stranger_07_A
+PREP motion 56 88 stranger_07_B
+PREP motion 57 88 stranger_05_B
+PREP motion 58 88 stranger_06_B
+PREP motion 59 88 stranger_08_A
+PREP motion 60 88 stranger_08_B
+PREP motion 61 88 stranger_09_A
+PREP motion 62 88 stranger_09_B
+PREP motion 63 88 stranger_10_B
+PREP motion 64 88 stranger_10_A
+PREP motion 65 88 stranger_11_A
+PREP motion 66 88 stranger_11_B
+PREP motion 67 88 stranger_12_A
+PREP motion 68 88 stranger_12_B
+PREP motion 69 88 stranger_13_A
+PREP motion 70 88 stranger_14_B
+PREP motion 71 88 stranger_13_B
+PREP motion 72 88 stranger_14_A
+PREP motion 73 88 stranger_16_B
+PREP motion 74 88 stranger_16_A
+PREP motion 75 88 stranger_17_B
+PREP motion 76 88 stranger_17_A
+PREP motion 77 88 stranger_18_A
+PREP motion 78 88 stranger_19_B
+PREP motion 79 88 stranger_19_A
+PREP motion 80 88 stranger_18_B
+PREP motion 81 88 stranger_20_B
+PREP motion 82 88 stranger_20_A
+PREP motion 83 88 stranger_22_A
+PREP motion 84 88 stranger_21_A
+PREP motion 85 88 stranger_21_B
+PREP motion 86 88 stranger_22_B
+PREP motion 87 88 stranger_23_B
+PREP motion 88 88 stranger_23_A

@@ -4,7 +4,7 @@ __pycache__/
 *.pyc
 
 # data (participant recordings are not shared)
-Data/
+Data
 *.snirf
 
 # system and editor files
@@ -13,3 +13,12 @@ Data/
 .ipynb_checkpoints/
 .vscode/
 .idea/
+
+# reviewer-revision handover: participant-level signals and recordings stay local
+Reviewer_Revision_25Hz_Handover/*/raw/
+Reviewer_Revision_25Hz_Handover/*/cache*/
+Reviewer_Revision_25Hz_Handover/*/chunks/
+
+# local working copies
+Return_to_collaborator/
+Reviewer_Revision_Colleague_25Hz_All_Remaining_Tasks.zip

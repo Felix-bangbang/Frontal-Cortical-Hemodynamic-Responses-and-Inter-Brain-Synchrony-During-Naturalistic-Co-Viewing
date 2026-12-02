@@ -1,0 +1,104 @@
+{
+  "python": "3.12.13 (main, Jun 11 2026, 03:55:21) [Clang 22.1.3 ]",
+  "PyWavelets": "1.8.0",
+  "pywt_path": "/Users/mark/Hyperscanning_Frontiers/.venv/lib/python3.12/site-packages/pywt/__init__.py",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "pandas": "3.0.2",
+  "mne": "1.12.1",
+  "acquisition_Hz": 25,
+  "analysis_Hz": 25,
+  "official_CWT_import_verified": true
+}
+PREP rest 1 92 friend_02_B
+PREP rest 2 92 friend_03_A
+PREP rest 3 92 friend_01_B
+PREP rest 4 92 friend_02_A
+PREP rest 5 92 friend_04_A
+PREP rest 6 92 friend_04_B
+PREP rest 7 92 friend_01_A
+PREP rest 8 92 friend_03_B
+PREP rest 9 92 friend_05_A
+PREP rest 10 92 friend_06_B
+PREP rest 11 92 friend_05_B
+PREP rest 12 92 friend_08_B
+PREP rest 13 92 friend_07_B
+PREP rest 14 92 friend_08_A
+PREP rest 15 92 friend_06_A
+PREP rest 16 92 friend_07_A
+PREP rest 17 92 friend_09_A
+PREP rest 18 92 friend_09_B
+PREP rest 19 92 friend_10_B
+PREP rest 20 92 friend_12_A
+PREP rest 21 92 friend_12_B
+PREP rest 22 92 friend_10_A
+PREP rest 23 92 friend_11_B
+PREP rest 24 92 friend_11_A
+PREP rest 25 92 friend_13_A
+PREP rest 26 92 friend_15_A
+PREP rest 27 92 friend_13_B
+PREP rest 28 92 friend_15_B
+PREP rest 29 92 friend_16_B
+PREP rest 30 92 friend_14_A
+PREP rest 31 92 friend_14_B
+PREP rest 32 92 friend_16_A
+PREP rest 33 92 friend_17_A
+PREP rest 34 92 friend_17_B
+PREP rest 35 92 friend_19_B
+PREP rest 36 92 friend_18_A
+PREP rest 37 92 friend_19_A
+PREP rest 38 92 friend_18_B
+PREP rest 39 92 friend_20_A
+PREP rest 40 92 friend_20_B
+PREP rest 41 92 friend_21_A
+PREP rest 42 92 friend_21_B
+PREP rest 43 92 friend_23_B
+PREP rest 44 92 friend_23_A
+PREP rest 45 92 friend_22_A
+PREP rest 46 92 stranger_01_B
+PREP rest 47 92 stranger_01_A
+PREP rest 48 92 friend_22_B
+PREP rest 49 92 stranger_02_A
+PREP rest 50 92 stranger_02_B
+PREP rest 51 92 stranger_05_A
+PREP rest 52 92 stranger_03_B
+PREP rest 53 92 stranger_03_A
+PREP rest 54 92 stranger_04_A
+PREP rest 55 92 stranger_05_B
+PREP rest 56 92 stranger_04_B
+PREP rest 57 92 stranger_06_A
+PREP rest 58 92 stranger_06_B
+PREP rest 59 92 stranger_07_B
+PREP rest 60 92 stranger_09_B
+PREP rest 61 92 stranger_08_A
+PREP rest 62 92 stranger_08_B
+PREP rest 63 92 stranger_07_A
+PREP rest 64 92 stranger_09_A
+PREP rest 65 92 stranger_10_A
+PREP rest 66 92 stranger_10_B
+PREP rest 67 92 stranger_11_A
+PREP rest 68 92 stranger_12_A
+PREP rest 69 92 stranger_11_B
+PREP rest 70 92 stranger_13_B
+PREP rest 71 92 stranger_12_B
+PREP rest 72 92 stranger_13_A
+PREP rest 73 92 stranger_14_A
+PREP rest 74 92 stranger_14_B
+PREP rest 75 92 stranger_15_A
+PREP rest 76 92 stranger_17_A
+PREP rest 77 92 stranger_17_B
+PREP rest 78 92 stranger_16_B
+PREP rest 79 92 stranger_15_B
+PREP rest 80 92 stranger_16_A
+PREP rest 81 92 stranger_18_A
+PREP rest 82 92 stranger_18_B
+PREP rest 83 92 stranger_19_A
+PREP rest 84 92 stranger_19_B
+PREP rest 85 92 stranger_20_A
+PREP rest 86 92 stranger_20_B
+PREP rest 87 92 stranger_21_A
+PREP rest 88 92 stranger_21_B
+PREP rest 89 92 stranger_22_A
+PREP rest 90 92 stranger_22_B
+PREP rest 91 92 stranger_23_A
+PREP rest 92 92 stranger_23_B

@@ -1,0 +1,20 @@
+{
+  "library": "PyWavelets",
+  "version": "1.8.0",
+  "sample_rate_hz": 25,
+  "n_scales": 64,
+  "band_hz": [
+    0.02,
+    0.1
+  ],
+  "windows_seconds": 50,
+  "trims_s": [
+    0,
+    30,
+    60,
+    120
+  ],
+  "nperm": 100000,
+  "nboot": 20000,
+  "completion": "complete, all channels passed"
+}

@@ -1,0 +1,433 @@
+question,marker,condition,specification,n_dyads,source_rate,method,family,alpha,power,MDE,standardized_MDE,null_low,null_high
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.008871037669,,,
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.007214246995,,-0.004998576538,0.005046103173
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01026482793,,,
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.008334866586,,-0.004998576538,0.005046103173
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01036171795,,,
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.008323319515,,-0.006058160906,0.006155175693
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01177216232,,,
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.009443939106,,-0.006058160906,0.006155175693
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01122679817,,,
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.008888103784,,-0.006688860851,0.006719959961
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.0126484146,,,
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01000872337,,-0.006688860851,0.006719959961
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01727871075,0.8447282285,,
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01999344069,0.9774469856,,
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.02017843615,0.9864911144,,
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02292503856,1.120768065,,
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.02186039929,1.068719573,,
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02462837284,1.204041324,,
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.006237715325,,,
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.007654309608,,-0.005276026496,0.005364093962
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.007217792514,,,
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.008835196815,,-0.005276026496,0.005364093962
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.007287928813,,,
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.008838801054,,-0.006402882298,0.006548585409
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.008280022145,,,
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.01001968826,,-0.006402882298,0.006548585409
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.007897839201,,,
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.009500698781,,-0.007073633052,0.007210483136
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.008897998838,,,
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01068158599,,-0.007073633052,0.007210483136
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01334109924,0.8451774895,,
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01543722847,0.9779702384,,
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01558420946,0.987281692,,
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01770557774,1.12167337,,
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01688622475,1.0697662,,
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01902452754,1.205230704,,
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.008603097119,,,
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.007652433838,,-0.005302182321,0.005358191392
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.009954765359,,,
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.008842474659,,-0.005302182321,0.005358191392
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01004687129,,,
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.008800300487,,-0.00642157412,0.006506058041
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01141440834,,,
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.009990341307,,-0.00642157412,0.006506058041
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01088432047,,,
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.009502225728,,-0.007098817229,0.007207983282
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01226249786,,,
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01069226655,,-0.007098817229,0.007207983282
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01814234853,0.8447489139,,
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.02099277151,0.977471076,,
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.021187273,0.9865275066,,
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02407120093,1.120809735,,
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.02295351505,1.068767744,,
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.0258599094,1.20409606,,
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.00542165793,,,
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.005207573074,,-0.003661020939,0.003643317552
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.006273509365,,,
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006019603355,,-0.003661020939,0.003643317552
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.006334029737,,,
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006017240265,,-0.004492240333,0.004452984742
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.007196258182,,,
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.006829270546,,-0.004492240333,0.004452984742
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.00686379134,,,
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.006444318608,,-0.004974926091,0.004880063086
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.007732984554,,,
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.007256348889,,-0.004974926091,0.004880063086
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01135508145,0.846082134,,
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01313926646,0.9790241187,,
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01327147026,0.9888747986,,
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01507822087,1.123498175,,
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01438541474,1.071876275,,
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01620732623,1.207629309,,
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.004986369267,,,
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.005699252582,,-0.003910418854,0.003996354167
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.005769804157,,,
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006566278741,,-0.003910418854,0.003996354167
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.005823635679,,,
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006571030863,,-0.004800825298,0.004868132447
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.006616336015,,,
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.007438057022,,-0.004800825298,0.004868132447
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.006309383817,,,
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.007059719296,,-0.005283254004,0.005356820881
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.007108298004,,,
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.007926745455,,-0.005283254004,0.005356820881
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01162383968,0.8465573963,,
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.0134503067,0.9795779136,,
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01358946019,0.9897123801,,
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01543961198,1.124457845,,
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01473286923,1.072986187,,
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01659894493,1.208891381,,
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.006123656372,,,
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.005722464144,,-0.00399488135,0.003995508341
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.007085839528,,,
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006621307221,,-0.00399488135,0.003995508341
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.007156698527,,,
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006632138267,,-0.004917791663,0.004905182465
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.008130984227,,,
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.007530981344,,-0.004917791663,0.004905182465
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.007757080975,,,
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.007143838471,,-0.00542784618,0.005416882669
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.00873949664,,,
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.008042681548,,-0.00542784618,0.005416882669
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01338750988,0.844730012,,
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01549087732,0.9774490626,,
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01563422793,0.9864942521,,
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.0177622926,1.120771658,,
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01693742289,1.068723726,,
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.0190820476,1.204046043,,
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.009100717337,,,
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.007383822214,,-0.005116452061,0.005178415884
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.0105306761,,,
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.008529845892,,-0.005116452061,0.005178415884
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01063621266,,,
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.008513884287,,-0.006236236219,0.006308477957
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.0120841927,,,
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.009659907965,,-0.006236236219,0.006308477957
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01152866106,,,
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.009164690411,,-0.006911429286,0.006959284081
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01298874766,,,
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01031071409,,-0.006911429286,0.006959284081
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01809288016,0.8646473258,,
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.02093567765,1.000502824,,
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.02114081795,1.010306349,,
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02401872916,1.14783991,,
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.02291128217,1.094915717,,
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02581276957,1.233575969,,
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.006459638299,,,
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.007739345847,,-0.005302905083,0.005426677295
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.007474617722,,,
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.008935939048,,-0.005302905083,0.005426677295
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.007549723548,,,
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.008955431318,,-0.006489002716,0.006642762766
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.008577524435,,,
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.01015202452,,-0.006489002716,0.006642762766
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.008183337785,,,
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.00963902592,,-0.007176182122,0.007326357368
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.009219752591,,,
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01083561912,,-0.007176182122,0.007326357368
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01371334511,0.8654215648,,
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01586811749,1.001404906,,
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01603078285,1.011670389,,
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01821326732,1.149402584,,
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01737851239,1.096722884,,
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01957962411,1.235630607,,
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.0090625139,,,
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.007732894972,,-0.005319771867,0.005427142997
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01048643819,,,
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.008925114726,,-0.005319771867,0.005427142997
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01058918948,,,
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.008971010462,,-0.006494756463,0.006665258487
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01203070165,,,
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.01016323022,,-0.006494756463,0.006665258487
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01147599358,,,
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.009635790473,,-0.007142828362,0.007330038498
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01292931468,,,
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01082801023,,-0.007142828362,0.007330038498
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01883831393,0.8646518733,,
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.02179823657,1.000508122,,
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.02201188666,1.010314358,,
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02500837856,1.147849083,,
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.02385534163,1.094926324,,
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02687638716,1.233588027,,
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.005658731512,,,
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.005304363502,,-0.0036911479,0.003719010557
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.006547877846,,,
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006131715035,,-0.0036911479,0.003719010557
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.006614433218,,,
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006107361157,,-0.004488385503,0.004522008212
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.007514927865,,,
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.00693471269,,-0.004488385503,0.004522008212
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.007170105553,,,
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.006622735933,,-0.004963585435,0.005037382988
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.008078226582,,,
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.007450087466,,-0.004963585435,0.005037382988
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01187384016,0.8661224621,,
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01373965142,1.002221738,,
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01388612661,1.012906187,,
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01577679673,1.150818762,,
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01505764273,1.09836097,,
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01696503903,1.237493614,,
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.005227468179,,,
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.005785566525,,-0.003971108106,0.004054747967
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.006048823687,,,
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006663904006,,-0.003971108106,0.004054747967
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.00610831302,,,
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006682327613,,-0.004833466759,0.004951509054
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.006939847204,,,
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.007560665094,,-0.004833466759,0.004951509054
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.006620020405,,,
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.007199694211,,-0.005310880879,0.005468875652
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.007458389403,,,
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.008078031692,,-0.005310880879,0.005468875652
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01209530959,0.8665552547,,
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01399597304,1.002726213,,
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01414872182,1.013669733,,
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01607525297,1.151693954,,
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01534496768,1.099373462,,
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01728891455,1.238645413,,
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.00640237326,,,
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.005887105569,,-0.004072655631,0.004130645856
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.007408435042,,,
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006808017386,,-0.004072655631,0.004130645856
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.007488562041,,,
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.00681722931,,-0.00494719783,0.005060769598
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.008508204297,,,
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.007738141127,,-0.00494719783,0.005060769598
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.008121176064,,,
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.007348349999,,-0.005465099871,0.005591890286
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.009149959338,,,
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.008269261815,,-0.005465099871,0.005591890286
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01393515017,0.8646506361,,
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.0161246754,1.00050668,,
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01628270581,1.010312179,,
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01849928041,1.147846588,,
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01764634398,1.094923439,,
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01988108025,1.233584746,,
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.007519337291,,,
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.00690274301,,-0.004748264118,0.00482568316
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.008700794027,,,
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.007973762993,,-0.004748264118,0.00482568316
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.00878605769,,,
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.007935581579,,-0.005835121,0.005858521729
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.009982108797,,,
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.009006601563,,-0.005835121,0.005858521729
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.009521862928,,,
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.008556168594,,-0.006433374308,0.006479108744
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01072771306,,,
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.009627188577,,-0.006433374308,0.006479108744
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01518024722,0.8646478399,,
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01756540478,1.000503423,,
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01773752641,1.010307255,,
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02015214581,1.147840947,,
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01922298155,1.094916916,,
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02165738235,1.233577332,,
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.006919926905,,,
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.00737514045,,-0.005082527665,0.005163898402
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.008007377877,,,
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.00851598514,,-0.005082527665,0.005163898402
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.008098132785,,,
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.00851407387,,-0.006202277862,0.006302831821
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.009200902601,,,
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.00965491856,,-0.006202277862,0.006302831821
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.008785263195,,,
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.009203051301,,-0.006796064414,0.006991809252
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.00989835715,,,
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01034389599,,-0.006796064414,0.006991809252
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01551318566,0.8685458521,,
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.0179512544,1.005047441,,
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01816806462,1.017186122,,
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02064254776,1.155726466,,
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01971937355,1.104040168,,
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02221844245,1.243957009,,
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.008021114324,,,
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.00728668598,,-0.00502149214,0.005103979153
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.009281411354,,,
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.008408369377,,-0.00502149214,0.005103979153
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.009372354024,,,
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.008389791692,,-0.006204686563,0.006207084865
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01064821769,,,
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.009511475089,,-0.006204686563,0.006207084865
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01015725196,,,
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.009003341344,,-0.006779541332,0.006820634517
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01144356743,,,
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01012502474,,-0.006779541332,0.006820634517
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01716957605,0.8647079543,,
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01986731121,1.000573455,,
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.02006268691,1.010413123,,
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02279385132,1.147962215,,
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.02174337221,1.095057143,,
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02449698377,1.233736736,,
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.005714210455,,,
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.00519917696,,-0.003622810845,0.003649057676
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.006612095884,,,
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006007336041,,-0.003622810845,0.003649057676
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.00668086634,,,
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006013980821,,-0.004425459656,0.004463861536
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.0075904508,,,
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.006822139902,,-0.004425459656,0.004463861536
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.007243254405,,,
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.006490219779,,-0.004862718134,0.004940100494
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.008160705497,,,
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.00729837886,,-0.004862718134,0.004940100494
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.0116286774,0.8651600013,,
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01345585835,1.001100127,,
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01359173842,1.011209445,,
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01544210375,1.148874463,,
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01473292093,1.09611209,,
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01659886428,1.234936093,,
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.004914309203,,,
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.00549633867,,-0.003804688549,0.003849411126
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.0056864662,,,
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006355493143,,-0.003804688549,0.003849411126
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.005742833799,,,
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006368997766,,-0.004644008206,0.004722070222
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.006524627202,,,
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.007228152239,,-0.004644008206,0.004722070222
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.006224244777,,,
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.006850783681,,-0.005089350615,0.005203856137
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.007012510105,,,
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.007709938154,,-0.005089350615,0.005203856137
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01067458415,0.8655854502,,
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01235189378,1.001595883,,
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.0124796972,1.011959264,,
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01417875951,1.149733588,,
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.0135297415,1.097105725,,
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01524342877,1.236065964,,
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.006240470048,,,
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.005646148835,,-0.003942167962,0.00394842223
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.007221021879,,,
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006528827773,,-0.003942167962,0.00394842223
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.007294271868,,,
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006533118042,,-0.004855832462,0.004835391437
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.008287316079,,,
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.00741579698,,-0.004855832462,0.004835391437
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.007906949733,,,
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.007017078862,,-0.005335661015,0.005319352257
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.00890838875,,,
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.0078997578,,-0.005335661015,0.005319352257
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.0133453898,0.8652033851,,
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01544231827,1.001150677,,
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01559864957,1.01128589,,
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01772224499,1.148962045,,
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01690861952,1.096213379,,
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01905013409,1.23505126,,
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.007980607146,,,
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.007609486952,,-0.005233075993,0.00532779882
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.009234539819,,,
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.008777424809,,-0.005233075993,0.00532779882
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.009325040268,,,
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.008755319222,,-0.006432290196,0.006473615699
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01059446356,,,
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.009923241688,,-0.006432290196,0.006473615699
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01010598823,,,
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.009404430215,,-0.007077453188,0.007122726692
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01138581233,,,
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01057235268,,-0.007077453188,0.007122726692
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01638342626,0.8648363274,,
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01895765841,1.000723012,,
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01914551076,1.010639225,,
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02175185871,1.148221215,,
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.02075039431,1.095356644,,
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02337831142,1.234077211,,
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.008088154265,,,
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.008128353885,,-0.005648609098,0.005681406625
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.009359006787,,,
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.009397404422,,-0.005648609098,0.005681406625
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.009452338176,,,
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.00936743176,,-0.006843638853,0.0069204845
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01073913613,,,
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.0106364823,,-0.006843638853,0.0069204845
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01024511581,,,
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.01004049593,,-0.007593670482,0.007593548665
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01154262449,,,
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01130954646,,-0.007593670482,0.007593548665
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01905628776,0.8655831836,,
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.02205062366,1.001593241,,
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.02227874935,1.011955268,,
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02531191371,1.149729009,,
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.02415326671,1.09710043,,
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02721253647,1.236059942,,
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.00927939025,,,
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.008131337222,,-0.005627939063,0.005701308933
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01073744291,,,
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.009387649295,,-0.005627939063,0.005701308933
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01084648953,,,
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.009376365844,,-0.006868000866,0.006946337555
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01232313728,,,
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.01063267792,,-0.006868000866,0.006946337555
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01175762526,,,
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.01009366344,,-0.007475126171,0.007663635152
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01324676917,,,
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.01134997551,,-0.007475126171,0.007663635152
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01947462955,0.8656028124,,
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.02253470359,1.001616116,,
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.02276809588,1.01198987,,
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.02586789043,1.149768659,,
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.02468397429,1.09714629,,
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02781047474,1.236112096,,
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.006185411224,,,
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.005743456157,,-0.003977142663,0.004020177049
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.007157337309,,,
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006632069635,,-0.003977142663,0.004020177049
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.007231773545,,,
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.006667453882,,-0.004861899973,0.004944174774
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.008216362594,,,
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.007556067361,,-0.004861899973,0.004944174774
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.007840532665,,,
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.007221845952,,-0.005382325543,0.005498566844
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.008833636495,,,
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.008110459431,,-0.005382325543,0.005498566844
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01209013399,0.8648719813,,
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01398979014,1.000764551,,
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01412870713,1.010702027,,
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01605210763,1.148293157,,
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01531326567,1.095439838,,
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01725261384,1.234171791,,
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.006200493228,,,
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.006009264987,,-0.004147670726,0.004205640584
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.00717478488,,,
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.006946452029,,-0.004147670726,0.004205640584
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.007249096603,,,
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.00693990754,,-0.005084418159,0.005136283136
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.008236035159,,,
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.007877094582,,-0.005084418159,0.005136283136
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.007859091692,,,
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.007457590824,,-0.005574749161,0.005653966421
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.008854533342,,,
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.008394777866,,-0.005574749161,0.005653966421
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.01380514698,0.8646590441,,
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01597424684,1.000516475,,
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01613088146,1.010326986,,
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01832679032,1.147863548,,
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01748186162,1.094943051,,
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.01969577099,1.233607041,,
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.00736638539,,,
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.8,0.006301222791,,-0.004389672661,0.004407905559
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.00852381026,,,
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,single,0.05,0.9,0.007278517209,,-0.004389672661,0.004407905559
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.008607362794,,,
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.8,0.007304377607,,-0.005377272875,0.005411056183
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.009779088714,,,
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni3,0.01666666667,0.9,0.008281667833,,-0.005377272875,0.005411056183
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.009328219731,,,
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.8,0.007876921228,,-0.005943512149,0.005983599803
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.0105095478,,,
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,conditional fixed-matrix rematching location shift,Bonferroni6,0.008333333333,0.9,0.008854211453,,-0.005943512149,0.005983599803
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.8,0.0149151243,0.8649964129,,
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,single,0.05,0.9,0.01725867268,1.000909524,,
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.8,0.01743130434,1.010921225,,
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni3,0.01666666667,0.9,0.01980433701,1.148544265,,
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.8,0.01889366507,1.095730225,,
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,t approximation using design-scale SE; fixed variance,Bonferroni6,0.008333333333,0.9,0.02128650413,1.234501929,,

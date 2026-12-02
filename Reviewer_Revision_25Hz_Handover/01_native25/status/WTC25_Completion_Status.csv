@@ -1,0 +1,13 @@
+film,marker,analysis,completed_channels,required_channels,invalid_channels,ready_for_inference
+Audio,hbo,raw92,24,24,[],True
+Audio,hbo,clean88,24,24,[],True
+Audio,hbr,raw92,24,24,[],True
+Audio,hbr,clean88,24,24,[],True
+Comedy,hbo,raw92,24,24,[],True
+Comedy,hbo,clean88,24,24,[],True
+Comedy,hbr,raw92,24,24,[],True
+Comedy,hbr,clean88,24,24,[],True
+Horror,hbo,raw92,24,24,[],True
+Horror,hbo,clean88,24,24,[],True
+Horror,hbr,raw92,24,24,[],True
+Horror,hbr,clean88,24,24,[],True

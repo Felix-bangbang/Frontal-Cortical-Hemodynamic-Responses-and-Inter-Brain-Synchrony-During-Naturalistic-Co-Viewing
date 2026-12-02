@@ -24,7 +24,6 @@ SIGNALS = ["tilt_x", "tilt_y", "tilt_z", "accel_energy", "gyro_energy"]
 REGRESSORS = SIGNALS + ["accel_energy_lagged", "gyro_energy_lagged"]
 ENERGY_CUTOFF = 0.5      # Hz; high-pass for movement energy
 LAG_SECONDS = 6.0        # delay of the lagged energy regressors
-DECIMATE = 5             # analyses here use every 5th sample (5 Hz; the band stops at 0.10 Hz)
 
 
 def band(x, fs):
@@ -41,7 +40,7 @@ def load_imu(path):
 
 
 def motion_signals(person, lengths):
-    """Motion regressors per film: {film: regressors x samples (decimated)}, or None for a flat sensor.
+    """Motion regressors per film: {film: regressors x samples (25 Hz)}, or None for a flat sensor.
 
     lengths: {film: number of samples at the full rate}, the common film lengths used for the HbO data.
     """
@@ -60,28 +59,15 @@ def motion_signals(person, lengths):
         first, n = int(round(onset * fs)), lengths[film]
         block = filtered[:, first: first + n]
         lagged = filtered[3:5, first - lag: first - lag + n]
-        out[film] = np.vstack([block, lagged])[:, ::DECIMATE]
+        out[film] = np.vstack([block, lagged])
     return out
-
-
-def movement_amount(person):
-    """Mean log accelerometer magnitude above 0.5 Hz in each film (how much the head moved)."""
-    accel, _ = load_imu(person["path"])
-    if np.std(accel, axis=1).max() < 1e-9:
-        return None
-    raw = mne.io.read_raw_snirf(str(person["path"]), verbose="error")
-    fs = raw.info["sfreq"]
-    moving = mne.filter.filter_data(accel, fs, ENERGY_CUTOFF, None, method="fir", phase="zero", verbose="error")
-    energy = np.log(np.linalg.norm(moving, axis=0) + 1e-4)
-    return {film: energy[int(round(onset * fs)): int(round((onset + length) * fs))].mean()
-            for film, (onset, length) in film_onsets(raw, person["latin"]).items()}
 
 
 def prepare_motion(films):
     """Motion regressors for everyone, leaving out dyads containing a flat IMU.
 
     Returns a dict with: info (participant records kept), keep (their indices), good
-    (participants x channels), partner (index of each one's partner), fs (Hz after decimation),
+    (participants x channels), partner (index of each one's partner), fs (Hz),
     flat (ids of flat IMUs), reg ({film: participants x regressors x samples}).
     """
     first = films[C.FILMS[0]]
@@ -95,7 +81,7 @@ def prepare_motion(films):
     info = [first["people"][k] for k in keep]
     partner = np.array([next(j for j, q in enumerate(info) if q["dyad"] == p["dyad"] and q["role"] != p["role"])
                         for p in info])
-    return dict(info=info, keep=keep, good=first["good"][keep], partner=partner, fs=first["sfreq"] / DECIMATE, flat=flat,
+    return dict(info=info, keep=keep, good=first["good"][keep], partner=partner, fs=first["sfreq"], flat=flat,
                 reg={f: np.array([moved[p["id"]][f] for p in info]) for f in C.FILMS})
 
 

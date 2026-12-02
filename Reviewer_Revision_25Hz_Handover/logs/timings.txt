@@ -1,0 +1,19 @@
+native_prepare 29 s
+native_validate 1 s
+extra_prepare_rest 20 s
+extra_prepare_motion 7 s
+spatial_prepare 18 s
+spatial_q1 4 s
+spatial_validate 2 s
+PREP_DONE
+pilot_motion 39 s
+pilot_rest 20 s
+pilot_native 17 s
+pilot_phase 90 s
+pilot_spatial 42 s
+PILOTS_DONE
+run_motion 201 s
+run_rest 2848 s
+run_spatial 12483 s
+run_native 5985 s (exit 0)
+run_phase 8613 s (exit 0)

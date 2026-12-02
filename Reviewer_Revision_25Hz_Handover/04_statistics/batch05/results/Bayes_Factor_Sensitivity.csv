@@ -1,0 +1,361 @@
+question,marker,condition,specification,n_dyads,source_rate,model,prior_scale,prior_units,BF10,BF01
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.5907483967,1.69276803
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.5931347155,1.685957631
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.5487500388,1.822323334
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.3420593138,2.923469584
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.3444462655,2.903210457
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.3090796008,3.235412487
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1787473575,5.594488298
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1802388351,5.54819387
+Q2,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.1599348156,6.252547303
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.915323455,1.09250997
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.7052786437,1.417879315
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.4262317535,2.346141487
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.5126195116,1.950764607
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.4123207543,2.4252963
+Q3,HbO,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.3186986266,3.137760619
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,11.50562464,0.08691401215
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,9.021749506,0.110843246
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,3.475540258,0.2877250516
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,9.669691223,0.1034159186
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,7.572774509,0.1320519974
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,2.870857891,0.3483279347
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,5.623808832,0.1778154325
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,4.406204125,0.2269527175
+Q2,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,1.678090949,0.5959152576
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,2.022787307,0.4943673496
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,2.24041691,0.4463454973
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,1.556650614,0.6424049114
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),1.600163052,0.6249363143
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),1.464541051,0.6828077637
+Q3,HbO,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),1.255739911,0.7963432487
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.12030477,0.8926142479
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.122265308,0.8910548982
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,1.294875626,0.7722749427
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.758999412,1.317524077
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.7612696104,1.313595061
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.873551846,1.144751745
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.4178293567,2.393321541
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.4195151013,2.383704417
+Q2,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.4788189749,2.088471954
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.8295386144,1.205489392
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.5930159334,1.686295332
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3441392946,2.905800109
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.4197370409,2.382444013
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.328600668,3.043207447
+Q3,HbO,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.2486465038,4.021773822
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.3912683547,2.555790643
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.3934588966,2.541561542
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.3871791121,2.582783959
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2076733011,4.815255475
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2092255891,4.779530096
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.2052153228,4.872930472
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1055193159,9.47693786
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1063721605,9.400955995
+Q2,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.1042279964,9.594351179
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.7867993168,1.270972125
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.5137125983,1.946613736
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2814000804,3.553659255
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.4985839794,2.005680169
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.3995615286,2.502743454
+Q3,HbR,Audio,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.3079447747,3.247335503
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,26067.75327,3.836157223e-05
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,2293.143564,0.0004360825967
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,1222.102122,0.0008182622238
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,36773.89505,2.719320319e-05
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,3221.451796,0.0003104190481
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,1669.615199,0.0005989404028
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,24522.10625,4.077953133e-05
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,2148.263793,0.0004654921817
+Q2,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,1113.649684,0.0008979484434
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.448753172,0.6902487045
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.228887391,0.8137442105
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.7474296756,1.337918513
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),1.010600856,0.989510343
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.8821330272,1.133615871
+Q3,HbR,Comedy,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.7277137098,1.374166773
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.7229708904,1.383181555
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.7288897113,1.371949672
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.7415507682,1.348525337
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4163250228,2.401969484
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4204670446,2.378307677
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.4256925631,2.349113155
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2166443985,4.615859016
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2189578871,4.56708828
+Q2,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.221259562,4.519578685
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.354560354,0.7382469133
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.213912336,0.8237827151
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.7683556793,1.301480586
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.9433331719,1.060070853
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.817156967,1.223755093
+Q3,HbR,Horror,full,46,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.6699804117,1.492580951
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.5651809192,1.769344941
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.5665139434,1.765181619
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.5062898833,1.975153036
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.3237186215,3.089102491
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.3255455123,3.071767118
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.2811402773,3.556943209
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1685558731,5.932750852
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1697627731,5.890572954
+Q2,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.1448433394,6.90401094
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.907627252,1.101773881
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.7004826494,1.427587108
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.4252260163,2.35169054
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.5031464957,1.987492725
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.404092473,2.474681086
+Q3,HbO,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.3120413509,3.20470347
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,15.44884085,0.0647297755
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,11.41425379,0.0876097569
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,4.587505844,0.2179833735
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,13.9714711,0.07157442426
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,10.30241915,0.09706458119
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,4.053933997,0.2466739717
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,8.316131347,0.120248221
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,6.134806101,0.1630043368
+Q2,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,2.422837597,0.4127391788
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.513487644,0.6607255789
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.462372923,0.6838201012
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.9605906918,1.041026119
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),1.105831191,0.9042971551
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.9777901125,1.022714371
+Q3,HbO,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.8156642291,1.225994673
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.9920878423,1.007975259
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.9974180259,1.002588658
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,1.166591729,0.8571979168
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.6622929981,1.509905741
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.6669369349,1.499392143
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.7723234881,1.294794235
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3633525667,2.75214789
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3663456887,2.729662259
+Q2,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.4208871711,2.375933667
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.8603510025,1.162316307
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.6370688974,1.569688937
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3781602594,2.644381516
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.447033799,2.236967322
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.3532201048,2.831095927
+Q3,HbO,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.2692574939,3.71391706
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.402859836,2.482252909
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.4050833774,2.468627586
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.3912458925,2.555937376
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2146812258,4.658069174
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2163118857,4.622954475
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.2076458942,4.815891035
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.109207398,9.156888807
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1101118013,9.081678693
+Q2,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.1055029167,9.478410937
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.755058408,1.324400854
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4876110211,2.050815008
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2662199279,3.756292805
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.4706428285,2.124753506
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.3745468142,2.669893221
+Q3,HbR,Audio,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.287137299,3.482654477
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,4625.052419,0.0002162137657
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,716.4530707,0.001395764832
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,570.0900571,0.001754108825
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,6060.872281,0.0001649927525
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,934.9827556,0.001069538442
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,729.5088906,0.001370785213
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,3969.422474,0.0002519258171
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,612.3958533,0.001632930717
+Q2,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,477.9713066,0.002092175799
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.190808138,0.839765843
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.9467163183,1.056282627
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.5629658746,1.776306602
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.8063912729,1.240092786
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.6877459685,1.454025245
+Q3,HbR,Comedy,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.5571868099,1.794730209
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.6302482915,1.586676257
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.6362932573,1.571602384
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.6403227955,1.561712322
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.3582904409,2.79103176
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.3624942465,2.758664474
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.3619904663,2.762503693
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1857897629,5.382427882
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1881292219,5.315495328
+Q2,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.1873368977,5.337976727
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.266955713,0.7892935716
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.119057725,0.8936089512
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.7074233952,1.413580618
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.8723323703,1.146352049
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.7509216916,1.331696782
+Q3,HbR,Horror,imu_raw0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.612937891,1.631486672
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.6862165449,1.457265942
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.691873813,1.445350267
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.6966965253,1.435345181
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4040818806,2.474745956
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4083196983,2.44906137
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.4074093482,2.454533762
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2120462708,4.715951834
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2144880515,4.662264369
+Q2,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.2132043417,4.690336004
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.0541715,0.948612251
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.8659077774,1.154857395
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.5344306804,1.871150061
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.6706016656,1.491198205
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.5591687209,1.788368989
+Q3,HbO,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.4448865389,2.247764121
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,3.027217338,0.3303363744
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,2.806946686,0.3562589931
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,2.262272752,0.4420333486
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,2.246651886,0.4451067858
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,2.08291453,0.4800965116
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,1.676005722,0.5966566743
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,1.263697115,0.791328862
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,1.172459012,0.8529082807
+Q2,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.9450808547,1.058110526
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.784510908,0.5603776336
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,2.104299489,0.4752175273
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,1.561104833,0.6405719711
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),1.485481235,0.673182519
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),1.354817518,0.7381067829
+Q3,HbO,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),1.159270383,0.8626115308
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.5228742112,1.912505874
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.5245998928,1.906214648
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.4993685076,2.002529164
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2928311544,3.414937191
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2946586398,3.393757606
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.2764576965,3.617189946
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1512952938,6.609590919
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1524234962,6.560668303
+Q2,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.1422922099,7.027791617
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.614165253,0.6195152559
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.945745716,0.5139417715
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,1.508812194,0.6627730104
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),1.37256788,0.7285614175
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),1.24179814,0.8052838607
+Q3,HbO,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),1.055535001,0.9473868694
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.4252615096,2.351494263
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.4280683392,2.336075594
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.4092258621,2.443638325
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2280663999,4.38468797
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.23005242,4.346835387
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.2180733792,4.585612437
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1162291833,8.603691188
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1173236564,8.523430234
+Q2,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.1109265906,9.014971024
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.9616167684,1.03991531
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.6861672622,1.457370608
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3896272281,2.566555744
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.6309498526,1.584912011
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.5220621398,1.91548079
+Q3,HbR,Audio,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.4128105781,2.422418545
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,24.34683746,0.04107309631
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,16.72072281,0.059806027
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,9.123433555,0.109607857
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,18.35273421,0.05448779393
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,12.59928737,0.07936956836
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,6.856217994,0.1458530054
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,10.27696352,0.09730500625
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,7.057632869,0.1416905666
+Q2,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,3.847242043,0.2599264587
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.8916814139,1.121476779
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.6028492615,1.658789459
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3340205471,2.993827801
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.5972807397,1.674254557
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.4907304155,2.037778724
+Q3,HbR,Comedy,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.3858587438,2.591621976
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.184021637,0.8445791606
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.178380169,0.8486225633
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,1.365174833,0.7325069113
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.7310245914,1.367943037
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.7284748883,1.372730915
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.8396850286,1.190922746
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3883221493,2.575181462
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3872395584,2.582380799
+Q2,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.4451463236,2.246452339
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.8457495906,1.182383073
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.5877950621,1.701273223
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3322576277,3.009712695
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.5115421375,1.95487317
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.41175694,2.428617232
+Q3,HbR,Horror,imu_clean0,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.3185257032,3.139464068
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.7078571643,1.412714387
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.7135312999,1.401480216
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.712019484,1.404455949
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4231263488,2.363360266
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4275008145,2.33917683
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.4241536927,2.357635963
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2232366947,4.479550289
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2257960638,4.428775166
+Q2,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.223457272,4.475128472
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.8591872959,1.16389058
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.6245995224,1.60102588
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3643455325,2.744647349
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.4773331555,2.094972848
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.3806112882,2.627352448
+Q3,HbO,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.2922367228,3.421883432
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,2.426818916,0.4120620593
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,2.316330992,0.4317172301
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,2.23506899,0.4474134823
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.908193929,0.5240557497
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.820405903,0.5493280362
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,1.754883777,0.5698383069
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,1.100138338,0.9089765947
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,1.050357444,0.9520568501
+Q2,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,1.012657471,0.9875007379
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.524912077,0.6557755135
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.911049356,0.5232727229
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,1.57444551,0.6351442421
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),1.350825992,0.7402877985
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),1.220115545,0.8195945082
+Q3,HbO,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),1.035699978,0.9655305794
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.7661960498,1.305148989
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.7720920532,1.29518235
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.7916893626,1.263121683
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4786804305,2.08907642
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.4835668055,2.067966595
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.4882506374,2.048128407
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2568481851,3.893350461
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.2598394751,3.848529942
+Q2,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.2603420124,3.841101138
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,1.109907595,0.9009759047
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,1.048726167,0.95353776
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.728100708,1.373436379
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.7319333309,1.366244653
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.6169708111,1.62082222
+Q3,HbO,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.4951626195,2.019538553
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.5072984487,1.971226213
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.511439434,1.955265733
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,0.5008746165,1.996507643
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2790724017,3.583299509
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.2819668723,3.546515914
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.2741720714,3.647344512
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1432979321,6.978467764
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.1448995026,6.90133494
+Q2,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.1405583664,7.114482231
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.8205080987,1.218757014
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.5515270722,1.813147623
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3062225388,3.265598946
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.5148127134,1.942453972
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.414746208,2.411113063
+Q3,HbR,Audio,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.3210572853,3.11470895
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,7.353418784,0.1359911667
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,6.124787805,0.1632709625
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,7.822650455,0.1278339107
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,5.784578104,0.1728734545
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,4.814587771,0.2077021019
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,6.156545678,0.162428747
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,3.298712778,0.3031485514
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,2.746974767,0.364036835
+Q2,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,3.510105803,0.2848916973
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.9565426371,1.045431705
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.7172158668,1.394280364
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.4202730729,2.379405354
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.5954772501,1.67932528
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.4890569185,2.044751771
+Q3,HbR,Comedy,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.3844227673,2.601302745
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.9676804223,1.03339902
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.9718981835,1.028914363
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.005,transformed WTC,1.15178748,0.8682157236
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.6056160159,1.651211285
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.609229334,1.641418008
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.01,transformed WTC,0.7147049481,1.399178784
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3238166297,3.088167526
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Student-t summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.3260462987,3.067049078
+Q2,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Conditional fixed-matrix Gaussian shift, normal raw-effect prior",0.02,transformed WTC,0.3803747857,2.628986036
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.005,transformed WTC,0.9659082997,1.035294966
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.01,transformed WTC,0.7451912486,1.341937391
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"Gaussian summary likelihood, normal raw-effect prior",0.02,transformed WTC,0.445189432,2.246234812
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.5,standardized effect (Cauchy),0.5912245287,1.69140479
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",0.7071067812,standardized effect (Cauchy),0.4851127057,2.061376641
+Q3,HbR,Horror,imu_clean60,44,official PyWavelets 1.8.0 25 Hz,"JZS independent groups, equal variance",1,standardized effect (Cauchy),0.381039836,2.624397518

@@ -1,0 +1,682 @@
+{
+ "Table_1": {
+  "caption": "Table 1.",
+  "cells": [
+   "stimulus",
+   [
+    "mean_z",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "median_z"
+   ],
+   [
+    "n_positive"
+   ],
+   [
+    "rank_biserial"
+   ],
+   [
+    "wilcoxon_q"
+   ]
+  ],
+  "source": "analysis/results/q1_isc.csv (raw)"
+ },
+ "Table_S1": {
+  "caption": "Table S1.",
+  "cells": [
+   "measure",
+   "stimulus",
+   [
+    "raw_z",
+    "raw_ci_low",
+    "raw_ci_high",
+    "raw_q3"
+   ],
+   [
+    "gsr_z",
+    "gsr_ci_low",
+    "gsr_ci_high",
+    "gsr_q3"
+   ],
+   [
+    "pc1_z",
+    "pc1_ci_low",
+    "pc1_ci_high",
+    "pc1_q3"
+   ]
+  ],
+  "source": "analysis/results/q1_isc.csv"
+ },
+ "Table_S9": {
+  "caption": "Table S9.",
+  "cells": [
+   "stimulus",
+   [
+    "mean_z",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "n_positive",
+    "n"
+   ],
+   [
+    "wilcoxon_q"
+   ],
+   [
+    "signflip_p"
+   ]
+  ],
+  "source": "analysis/results/q1_isc.csv (HbR raw)"
+ },
+ "Table_2": {
+  "caption": "Table 2.",
+  "cells": [
+   "stimulus",
+   [
+    "real"
+   ],
+   [
+    "pseudo"
+   ],
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "p_one_sided"
+   ],
+   [
+    "p_two_sided"
+   ],
+   [
+    "q3"
+   ]
+  ],
+  "source": "Q2_Official_PyWavelets25Hz.csv (raw92, 0 s); p and q: Monte_Carlo_1million_Precision_Check.csv (rawQ2)"
+ },
+ "Table_S10": {
+  "caption": "Table S10.",
+  "cells": [
+   "stimulus",
+   [
+    "real"
+   ],
+   [
+    "pseudo"
+   ],
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "p_two_sided"
+   ],
+   [
+    "q3"
+   ],
+   [
+    "q6"
+   ]
+  ],
+  "source": "Q2_Official_PyWavelets25Hz.csv (raw92 HbR, 0 s); p, q: Monte_Carlo_1million_Precision_Check.csv"
+ },
+ "Table_3": {
+  "caption": "Table 3.",
+  "cells": [
+   "stimulus",
+   [
+    "delta_0s",
+    "q3_0s"
+   ],
+   [
+    "delta_30s",
+    "q3_30s"
+   ],
+   [
+    "delta_60s",
+    "q3_60s"
+   ],
+   [
+    "delta_120s",
+    "q3_120s"
+   ]
+  ],
+  "source": "Q2_Official_PyWavelets25Hz.csv (raw92); 0 s q: Monte_Carlo_1million_Precision_Check.csv"
+ },
+ "Table_S2": {
+  "caption": "Table S2.",
+  "cells": [
+   "stimulus",
+   "trim_s",
+   [
+    "real"
+   ],
+   [
+    "pseudo"
+   ],
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "p_two_sided"
+   ],
+   [
+    "q3",
+    "q6"
+   ]
+  ],
+  "source": "Q2_Official_PyWavelets25Hz.csv (raw92); 0 s p, q: Monte_Carlo_1million_Precision_Check.csv"
+ },
+ "Table_4": {
+  "caption": "Table 4.",
+  "cells": [
+   "stimulus",
+   [
+    "friends_mean",
+    "friends_median"
+   ],
+   [
+    "strangers_mean",
+    "strangers_median"
+   ],
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "rank_biserial"
+   ],
+   [
+    "p"
+   ],
+   [
+    "q3"
+   ]
+  ],
+  "source": "Q3_Familiarity_All_Motion_Trim_25Hz.csv (HbO raw92, 0 s)"
+ },
+ "Table_S5": {
+  "caption": "Table S5.",
+  "cells": [
+   "stimulus",
+   "trim_s",
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "p"
+   ],
+   [
+    "q3"
+   ]
+  ],
+  "source": "Q3_Familiarity_All_Motion_Trim_25Hz.csv (HbO raw92)"
+ },
+ "Table_S8": {
+  "caption": "Table S8.",
+  "cells": [
+   "stimulus",
+   [
+    "raw44_delta",
+    "raw44_q3",
+    "raw44_ci_low",
+    "raw44_ci_high"
+   ],
+   [
+    "own_motion44_delta",
+    "own_motion44_q3",
+    "own_motion44_ci_low",
+    "own_motion44_ci_high"
+   ],
+   [
+    "coupling44_delta",
+    "coupling44_q3",
+    "coupling44_ci_low",
+    "coupling44_ci_high"
+   ]
+  ],
+  "source": "Q3_Familiarity_All_Motion_Trim_25Hz.csv (raw44, own_motion44, coupling44; 0 s)"
+ },
+ "Table_S13": {
+  "caption": "Table S13.",
+  "cells": [
+   "stimulus",
+   [
+    "friends_mean"
+   ],
+   [
+    "strangers_mean"
+   ],
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "p"
+   ],
+   [
+    "q3"
+   ]
+  ],
+  "source": "Q3_Familiarity_All_Motion_Trim_25Hz.csv (HbR raw92, 0 s)"
+ },
+ "Table_5": {
+  "caption": "Table 5.",
+  "cells": [
+   "stimulus",
+   [
+    "angle_deg",
+    "angle_ci_low",
+    "angle_ci_high"
+   ],
+   [
+    "Rbar",
+    "R_ci_low",
+    "R_ci_high"
+   ],
+   [
+    "rayleigh_q3"
+   ],
+   [
+    "vtest_q3"
+   ]
+  ],
+  "source": "Q4_25Hz_Rayleigh_MatchedPseudo_Motion.csv (hbo raw92)"
+ },
+ "Table_S14": {
+  "caption": "Table S14.",
+  "cells": [
+   "stimulus",
+   [
+    "angle_deg",
+    "angle_ci_low",
+    "angle_ci_high"
+   ],
+   [
+    "Rbar",
+    "R_ci_low",
+    "R_ci_high"
+   ],
+   [
+    "rayleigh_q3"
+   ],
+   [
+    "vtest_q3"
+   ]
+  ],
+  "source": "Q4_25Hz_Rayleigh_MatchedPseudo_Motion.csv (hbr raw92)"
+ },
+ "Table_S15": {
+  "caption": "Table S15.",
+  "cells": [
+   "specification",
+   "stimulus",
+   [
+    "angle_deg",
+    "angle_ci_low",
+    "angle_ci_high"
+   ],
+   [
+    "Rbar",
+    "R_ci_low",
+    "R_ci_high"
+   ],
+   [
+    "pseudo_mean_Rbar"
+   ],
+   [
+    "rayleigh_q3",
+    "vtest_q3"
+   ],
+   [
+    "Rbar_vs_pseudo_q3",
+    "cosine_vs_pseudo_q3"
+   ]
+  ],
+  "source": "Q4_25Hz_Rayleigh_MatchedPseudo_Motion.csv"
+ },
+ "Table_S3": {
+  "caption": "Table S3.",
+  "cells": [
+   "measure",
+   "condition",
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "p_two_sided"
+   ],
+   [
+    "q3"
+   ],
+   [
+    "q6"
+   ]
+  ],
+  "source": "Q2_Latin_Matched_25Hz.csv"
+ },
+ "Table_S4": {
+  "caption": "Table S4.",
+  "cells": [
+   "specification",
+   "stimulus",
+   [
+    "hbo_delta",
+    "hbo_ci_low",
+    "hbo_ci_high",
+    "hbo_q3",
+    "hbo_q6",
+    "hbo_q42"
+   ],
+   [
+    "hbr_delta",
+    "hbr_ci_low",
+    "hbr_ci_high",
+    "hbr_q3",
+    "hbr_q6",
+    "hbr_q42"
+   ]
+  ],
+  "source": "Q2_Sensitivity_CI.csv"
+ },
+ "Table_S6": {
+  "caption": "Table S6.",
+  "cells": [
+   "measure",
+   "stimulus",
+   [
+    "unadjusted_z",
+    "unadjusted_ci_low",
+    "unadjusted_ci_high",
+    "unadjusted_q3"
+   ],
+   [
+    "regressed_z",
+    "regressed_ci_low",
+    "regressed_ci_high",
+    "regressed_q3"
+   ]
+  ],
+  "source": "analysis/results/motion_isc.csv (HbO)"
+ },
+ "Table_S12": {
+  "caption": "Table S12.",
+  "cells": [
+   "measure",
+   "stimulus",
+   [
+    "unadjusted_z",
+    "unadjusted_ci_low",
+    "unadjusted_ci_high",
+    "unadjusted_q3"
+   ],
+   [
+    "regressed_z",
+    "regressed_ci_low",
+    "regressed_ci_high",
+    "regressed_q3"
+   ]
+  ],
+  "source": "analysis/results/motion_isc.csv (HbR)"
+ },
+ "Table_S7": {
+  "caption": "Table S7.",
+  "cells": [
+   "stimulus_trim",
+   [
+    "unchanged_delta",
+    "unchanged_ci_low",
+    "unchanged_ci_high",
+    "unchanged_q3",
+    "unchanged_q6"
+   ],
+   [
+    "own_motion_delta",
+    "own_motion_ci_low",
+    "own_motion_ci_high",
+    "own_motion_q3",
+    "own_motion_q6"
+   ],
+   [
+    "coupling_delta",
+    "coupling_ci_low",
+    "coupling_ci_high",
+    "coupling_q3",
+    "coupling_q6"
+   ]
+  ],
+  "source": "Q2_Unadjusted44_25Hz.csv; Q2_Official_PyWavelets25Hz.csv (clean88; 60 s q: Monte_Carlo clean60); Motion_Coupling_Adjusted_25Hz.csv (hbo)"
+ },
+ "Table_S11": {
+  "caption": "Table S11.",
+  "cells": [
+   "stimulus_trim",
+   [
+    "unchanged_delta",
+    "unchanged_ci_low",
+    "unchanged_ci_high",
+    "unchanged_q3",
+    "unchanged_q6"
+   ],
+   [
+    "own_motion_delta",
+    "own_motion_ci_low",
+    "own_motion_ci_high",
+    "own_motion_q3",
+    "own_motion_q6"
+   ],
+   [
+    "coupling_delta",
+    "coupling_ci_low",
+    "coupling_ci_high",
+    "coupling_q3",
+    "coupling_q6"
+   ]
+  ],
+  "source": "Q2_Unadjusted44_25Hz.csv; Q2_Official_PyWavelets25Hz.csv (clean88; 60 s q: Monte_Carlo clean60); Motion_Coupling_Adjusted_25Hz.csv (hbr)"
+ },
+ "Table_S16": {
+  "caption": "Table S16.",
+  "cells": [
+   "measure",
+   [
+    "friends"
+   ],
+   [
+    "strangers"
+   ],
+   [
+    "difference",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "q3"
+   ]
+  ],
+  "source": "Quality_Group_Comparisons.csv"
+ },
+ "Table_S17": {
+  "caption": "Table S17.",
+  "cells": [
+   "measure",
+   "contrast",
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "p_two_sided"
+   ],
+   [
+    "q3"
+   ],
+   [
+    "q6"
+   ]
+  ],
+  "source": "Direct_Stimulus_Contrasts25Hz.csv (raw92, 0 s); p, q: Monte_Carlo_1million_Precision_Check.csv (raw_direct)"
+ },
+ "Table_S18": {
+  "caption": "Table S18.",
+  "cells": [
+   "measure",
+   "stimulus",
+   [
+    "friends_delta",
+    "friends_ci_low",
+    "friends_ci_high",
+    "friends_q3"
+   ],
+   [
+    "strangers_delta",
+    "strangers_ci_low",
+    "strangers_ci_high",
+    "strangers_q3"
+   ],
+   [
+    "difference",
+    "difference_ci_low",
+    "difference_ci_high",
+    "difference_q3"
+   ]
+  ],
+  "source": "Q2_Within_Familiarity_25Hz.csv; Q2_Familiarity_Interaction_25Hz.csv"
+ },
+ "Table_S19": {
+  "caption": "Table S19.",
+  "cells": [
+   "measure",
+   "block",
+   "null",
+   [
+    "real"
+   ],
+   [
+    "pseudo"
+   ],
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "q"
+   ]
+  ],
+  "source": "Rest_Talk_Slots_25Hz.csv"
+ },
+ "Table_S20": {
+  "caption": "Table S20.",
+  "cells": [
+   "measure",
+   "stimulus",
+   "reference",
+   [
+    "delta",
+    "ci_low",
+    "ci_high"
+   ],
+   [
+    "p_two_sided"
+   ],
+   [
+    "q3"
+   ],
+   [
+    "q6"
+   ]
+  ],
+  "source": "Film250_vs_Rest_25Hz.csv; p, q: Monte_Carlo_1million_Precision_Check.csv (matched46)"
+ },
+ "Table_S21": {
+  "caption": "Table S21.",
+  "cells": [
+   "question",
+   "measure",
+   "stimulus",
+   [
+    "ci90_t_low",
+    "ci90_t_high"
+   ],
+   [
+    "tost_p_bonf6_0.0025"
+   ],
+   [
+    "tost_p_bonf6_0.005"
+   ],
+   [
+    "tost_p_bonf6_0.01"
+   ],
+   [
+    "tost_p_bonf6_0.02"
+   ]
+  ],
+  "source": "Effect_Uncertainty.csv (90% t CI); TOST_Margin_Sensitivity.csv (p_bonf6)"
+ },
+ "Table_S22": {
+  "caption": "Table S22.",
+  "cells": [
+   "question",
+   "measure",
+   "stimulus",
+   [
+    "bf10_default"
+   ],
+   [
+    "bf10_min",
+    "bf10_max"
+   ],
+   [
+    "bf10_shift"
+   ],
+   [
+    "mde_t"
+   ],
+   [
+    "mde_rematch"
+   ]
+  ],
+  "source": "Bayes_Factor_Sensitivity.csv; Power_Sensitivity.csv (Bonferroni3, 80% power)"
+ },
+ "Table_S23": {
+  "caption": "Table S23.",
+  "cells": [
+   "measure",
+   "contrast",
+   [
+    "real_change",
+    "real_ci_low",
+    "real_ci_high",
+    "real_q3"
+   ],
+   [
+    "real_minus_pseudo_change",
+    "rmp_ci_low",
+    "rmp_ci_high",
+    "rmp_q3"
+   ],
+   [
+    "friends_minus_strangers",
+    "fms_ci_low",
+    "fms_ci_high",
+    "fms_q3"
+   ]
+  ],
+  "source": "Film250_Session_Shift_25Hz.csv"
+ }
+}
