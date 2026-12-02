@@ -1,7 +1,5 @@
 # Shared Frontal Hemodynamic Responses and Dyadic Coherence During Naturalistic Co-Viewing
 
-Analysis code accompanying an fNIRS hyperscanning study of **92 participants (46 dyads: 23 friend and 23 stranger pairs)** viewing audio, comic, and horror stimuli together.
-
 ## Overview
 
 The study examines shared hemodynamic responses using inter-subject correlation (ISC), wavelet transform coherence (WTC) in real versus stimulus-matched pseudo-dyads, and the role of social familiarity. Additional analyses assess phase relationships, head motion, stimulus boundaries, HbR, and bootstrap confidence intervals.
@@ -10,7 +8,7 @@ The study examines shared hemodynamic responses using inter-subject correlation 
 
 Analysis code for the paper on shared responses and partner coherence in 46 dyads (23 friend and 23 stranger pairs,
 92 participants) who watched an audio story, a comedy and a horror film together while frontal fNIRS was recorded
-from both partners. Every analysis runs on the native 25 Hz signals.
+from both partners. Every analysis runs on the native 25 Hz signals. Put the data (comprising .snirf files) in Data/friend/ and Data/stranger/
 
 | Folder | Contents |
 |---|---|
