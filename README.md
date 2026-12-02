@@ -1,6 +1,5 @@
 # Shared Frontal Hemodynamic Responses and Dyadic Coherence During Naturalistic Co-Viewing
 
-<<<<<<< HEAD
 Analysis code for the paper on shared responses and partner coherence in 46 dyads (23 friend and 23 stranger pairs,
 92 participants) who watched an audio story, a comedy and a horror film together while frontal fNIRS was recorded
 from both partners. Every analysis runs on the native 25 Hz signals.
@@ -43,4 +42,3 @@ The **de-identified fNIRS data** supporting the findings of this study are publi
 ## Citation
 
 Please cite the associated publication once available. Until then, reference this repository and the commit used.
->>>>>>> 7be5dba6dc38b3a23664a80cba107f25efdc3057
