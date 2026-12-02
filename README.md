@@ -7,7 +7,7 @@ Analysis code accompanying an fNIRS hyperscanning study of **92 participants (46
 The study examines shared hemodynamic responses using inter-subject correlation (ISC), wavelet transform coherence (WTC) in real versus stimulus-matched pseudo-dyads, and the role of social familiarity. Additional analyses assess phase relationships, head motion, stimulus boundaries, HbR, and bootstrap confidence intervals.
 
 ## Code and documentation
-=======
+
 Analysis code for the paper on shared responses and partner coherence in 46 dyads (23 friend and 23 stranger pairs,
 92 participants) who watched an audio story, a comedy and a horror film together while frontal fNIRS was recorded
 from both partners. Every analysis runs on the native 25 Hz signals.
