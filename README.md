@@ -1,5 +1,6 @@
 # Shared Frontal Hemodynamic Responses and Dyadic Coherence During Naturalistic Co-Viewing
 
+<<<<<<< HEAD
 Analysis code accompanying an fNIRS hyperscanning study of **92 participants (46 dyads: 23 friend and 23 stranger pairs)** viewing audio, comic, and horror stimuli together.
 
 ## Overview
@@ -11,6 +12,11 @@ The study examines shared hemodynamic responses using inter-subject correlation 
 Non-partner ISC was positive in all three conditions. Actual partners showed a small WTC advantage during comic (difference = 0.0062; FDR-adjusted *p* = 0.036). No familiarity comparison survived correction. These results do not establish movement-independent neural coupling.
 
 ## Code and documentation
+=======
+Analysis code for the paper on shared responses and partner coherence in 46 dyads (23 friend and 23 stranger pairs,
+92 participants) who watched an audio story, a comedy and a horror film together while frontal fNIRS was recorded
+from both partners. Every analysis runs on the native 25 Hz signals.
+>>>>>>> f9a7469ec43c624f82760aec2020ccbf0a11d4af
 
 | Folder | Contents |
 |---|---|
