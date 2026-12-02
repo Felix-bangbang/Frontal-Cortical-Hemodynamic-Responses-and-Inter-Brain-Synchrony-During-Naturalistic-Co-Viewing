@@ -25,7 +25,7 @@ uv run sh reproduce.sh       # everything from the recordings (about 7 h on 10 c
 uv run sh reproduce.sh stats # statistics and tables from the saved 25 Hz matrices (about 1 min)
 ```
 
-The **de-identified fNIRS data** supporting the findings of this study are publicly available on Zenodo at [https://zenodo.org/records/24202317].
+The **de-identified fNIRS data** supporting the findings of this study are publicly available on [Zenodo](https://zenodo.org/records/24202317).
 
 ## Citation
 
