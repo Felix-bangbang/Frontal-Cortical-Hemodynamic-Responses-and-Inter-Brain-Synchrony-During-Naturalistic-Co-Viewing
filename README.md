@@ -4,11 +4,7 @@ Analysis code accompanying an fNIRS hyperscanning study of **92 participants (46
 
 ## Overview
 
-The study examines shared hemodynamic responses using inter-subject correlation (ISC), wavelet transform coherence (WTC) in actual versus stimulus-matched pseudo-dyads, and the role of social familiarity. Additional analyses assess phase relationships, head motion, stimulus boundaries, HbR, and bootstrap confidence intervals.
-
-## Key findings
-
-Non-partner ISC was positive in all three conditions. Actual partners showed a small WTC advantage during comic (difference = 0.0062; FDR-adjusted *p* = 0.036). No familiarity comparison survived correction. These results do not establish movement-independent neural coupling.
+The study examines shared hemodynamic responses using inter-subject correlation (ISC), wavelet transform coherence (WTC) in real versus stimulus-matched pseudo-dyads, and the role of social familiarity. Additional analyses assess phase relationships, head motion, stimulus boundaries, HbR, and bootstrap confidence intervals.
 
 ## Code and documentation
 =======
